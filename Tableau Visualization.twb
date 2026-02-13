@@ -1,0 +1,2040 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.25.1210.1815                               -->
+<workbook original-version='18.1' source-build='2025.3.1 (20253.25.1210.1815)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='level_misconduct_combo' inline='true' name='federated.1ax5jxn01y8rhd18f4ol803daaln' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='level_misconduct_combo' name='textscan.1d2cdov1e2tijp1fybeyw0idsdsb'>
+            <connection class='textscan' directory='C:/Users/creat/OneDrive/Documents/Post Bootcamp Work/Portfolio Projects/School District Analysis/SQL' filename='level_misconduct_combo.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1d2cdov1e2tijp1fybeyw0idsdsb' name='level_misconduct_combo.csv' table='[level_misconduct_combo#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='School_ID' ordinal='0' />
+            <column datatype='string' name='Name_of_School' ordinal='1' />
+            <column datatype='string' name='Elementary_Schools' ordinal='2' />
+            <column datatype='string' name='performance_level' ordinal='3' />
+            <column datatype='string' name='Leaders_Score' ordinal='4' />
+            <column datatype='string' name='Teachers_Score' ordinal='5' />
+            <column datatype='string' name='Parent_Engagement_Score' ordinal='6' />
+            <column datatype='real' name='Average_Student_Attendance' ordinal='7' />
+            <column datatype='real' name='misconduct_rate' ordinal='8' />
+            <column datatype='real' name='Average_Teacher_Attendance' ordinal='9' />
+            <column datatype='real' name='ISAT_Exceeding_Math_%' ordinal='10' />
+            <column datatype='real' name='ISAT_Exceeding_Reading_%' ordinal='11' />
+            <column datatype='real' name='Latitude' ordinal='12' />
+            <column datatype='real' name='Longitude' ordinal='13' />
+            <column datatype='string' name='Neighborhood' ordinal='14' />
+            <column datatype='string' name='Location' ordinal='15' />
+            <column datatype='string' name='misconduct_category' ordinal='16' />
+            <column datatype='string' name='expected_outcomes' ordinal='17' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>School_ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[School_ID]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>School_ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name_of_School</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Name_of_School]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Name_of_School</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Elementary_Schools</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Elementary_Schools]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Elementary_Schools</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>performance_level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[performance_level]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>performance_level</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Leaders_Score</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Leaders_Score]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Leaders_Score</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Teachers_Score</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Teachers_Score]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Teachers_Score</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Parent_Engagement_Score</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Parent_Engagement_Score]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Parent_Engagement_Score</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Average_Student_Attendance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Average_Student_Attendance]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Average_Student_Attendance</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>misconduct_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[misconduct_rate]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>misconduct_rate</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Average_Teacher_Attendance</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Average_Teacher_Attendance]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Average_Teacher_Attendance</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ISAT_Exceeding_Math_%</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ISAT_Exceeding_Math_%]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>ISAT_Exceeding_Math_%</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ISAT_Exceeding_Reading_%</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[ISAT_Exceeding_Reading_%]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>ISAT_Exceeding_Reading_%</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Latitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Latitude]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Latitude</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Longitude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Longitude]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Longitude</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Neighborhood</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Neighborhood]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Neighborhood</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Location</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Location]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>Location</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>misconduct_category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[misconduct_category]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>misconduct_category</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>expected_outcomes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[expected_outcomes]</local-name>
+            <parent-name>[level_misconduct_combo.csv]</parent-name>
+            <remote-alias>expected_outcomes</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Average Student Attendance' datatype='real' name='[Average_Student_Attendance]' role='measure' type='quantitative' />
+      <column caption='Average Teacher Attendance' datatype='real' name='[Average_Teacher_Attendance]' role='measure' type='quantitative' />
+      <column caption='Elementary Schools' datatype='string' name='[Elementary_Schools]' role='dimension' type='nominal' />
+      <column caption='ISAT Exceeding Math %' datatype='real' name='[ISAT_Exceeding_Math_%]' role='measure' type='quantitative' />
+      <column caption='ISAT Exceeding Reading %' datatype='real' name='[ISAT_Exceeding_Reading_%]' role='measure' type='quantitative' />
+      <column aggregation='Avg' datatype='real' name='[Latitude]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column caption='Leaders Score' datatype='string' name='[Leaders_Score]' role='dimension' type='nominal' />
+      <column aggregation='Avg' datatype='real' name='[Longitude]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column caption='Name of School' datatype='string' name='[Name_of_School]' role='dimension' type='nominal' />
+      <column caption='Parent Engagement Score' datatype='string' name='[Parent_Engagement_Score]' role='dimension' type='nominal' />
+      <column caption='School ID' datatype='integer' name='[School_ID]' role='dimension' type='ordinal' />
+      <column caption='Teachers Score' datatype='string' name='[Teachers_Score]' role='dimension' type='nominal' />
+      <column caption='level_misconduct_combo.csv' datatype='table' name='[__tableau_internal_object_id__].[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]' role='measure' type='quantitative' />
+      <column caption='Expected Outcomes' datatype='string' name='[expected_outcomes]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;aligned expectations&quot;' value='Aligned Expectations' />
+          <alias key='&quot;higher than expected misconduct&quot;' value='Higher Than Expected Misconduct' />
+          <alias key='&quot;lower than expected misconduct&quot;' value='Lower Than Expected Misconduct' />
+        </aliases>
+      </column>
+      <column caption='Misconduct Category' datatype='string' name='[misconduct_category]' role='dimension' type='nominal' />
+      <column caption='Misconduct Rate' datatype='real' name='[misconduct_rate]' role='measure' type='quantitative' />
+      <column caption='Performance Level' datatype='string' name='[performance_level]' role='dimension' type='nominal' />
+      <column-instance column='[expected_outcomes]' derivation='None' name='[none:expected_outcomes:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/creat/AppData/Local/Temp/TableauTemp/#TableauTemp_0ot1xlk1frkj8u1d2nmsx081s4o0.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='02/02/2026 02:05:10 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>School_ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[School_ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>School_ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>448</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Name_of_School</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Name_of_School]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Name_of_School</remote-alias>
+              <ordinal>1</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>448</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Elementary_Schools</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Elementary_Schools]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Elementary_Schools</remote-alias>
+              <ordinal>2</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>performance_level</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[performance_level]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>performance_level</remote-alias>
+              <ordinal>3</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Leaders_Score</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Leaders_Score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Leaders_Score</remote-alias>
+              <ordinal>4</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>75</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Teachers_Score</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Teachers_Score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Teachers_Score</remote-alias>
+              <ordinal>5</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>74</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Parent_Engagement_Score</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Parent_Engagement_Score]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Parent_Engagement_Score</remote-alias>
+              <ordinal>6</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>30</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Average_Student_Attendance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Average_Student_Attendance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Average_Student_Attendance</remote-alias>
+              <ordinal>7</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>misconduct_rate</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[misconduct_rate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>misconduct_rate</remote-alias>
+              <ordinal>8</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>295</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Average_Teacher_Attendance</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Average_Teacher_Attendance]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Average_Teacher_Attendance</remote-alias>
+              <ordinal>9</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ISAT_Exceeding_Math_%</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ISAT_Exceeding_Math_%]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ISAT_Exceeding_Math_%</remote-alias>
+              <ordinal>10</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>274</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ISAT_Exceeding_Reading_%</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[ISAT_Exceeding_Reading_%]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ISAT_Exceeding_Reading_%</remote-alias>
+              <ordinal>11</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>244</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Latitude</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Latitude]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Latitude</remote-alias>
+              <ordinal>12</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>447</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Longitude</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Longitude]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Longitude</remote-alias>
+              <ordinal>13</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>447</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Neighborhood</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Neighborhood]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Neighborhood</remote-alias>
+              <ordinal>14</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>76</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Location</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Location]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Location</remote-alias>
+              <ordinal>15</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>447</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>misconduct_category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[misconduct_category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>misconduct_category</remote-alias>
+              <ordinal>16</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>expected_outcomes</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[expected_outcomes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>expected_outcomes</remote-alias>
+              <ordinal>17</ordinal>
+              <family>level_misconduct_combo.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:expected_outcomes:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;aligned expectations&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;higher than expected misconduct&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;lower than expected misconduct&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='level_misconduct_combo.csv' id='level_misconduct_combo.csv_FFF1E36E753540019B76669F2A4718EB'>
+            <properties context=''>
+              <relation connection='textscan.1d2cdov1e2tijp1fybeyw0idsdsb' name='level_misconduct_combo.csv' table='[level_misconduct_combo#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='School_ID' ordinal='0' />
+                  <column datatype='string' name='Name_of_School' ordinal='1' />
+                  <column datatype='string' name='Elementary_Schools' ordinal='2' />
+                  <column datatype='string' name='performance_level' ordinal='3' />
+                  <column datatype='string' name='Leaders_Score' ordinal='4' />
+                  <column datatype='string' name='Teachers_Score' ordinal='5' />
+                  <column datatype='string' name='Parent_Engagement_Score' ordinal='6' />
+                  <column datatype='real' name='Average_Student_Attendance' ordinal='7' />
+                  <column datatype='real' name='misconduct_rate' ordinal='8' />
+                  <column datatype='real' name='Average_Teacher_Attendance' ordinal='9' />
+                  <column datatype='real' name='ISAT_Exceeding_Math_%' ordinal='10' />
+                  <column datatype='real' name='ISAT_Exceeding_Reading_%' ordinal='11' />
+                  <column datatype='real' name='Latitude' ordinal='12' />
+                  <column datatype='real' name='Longitude' ordinal='13' />
+                  <column datatype='string' name='Neighborhood' ordinal='14' />
+                  <column datatype='string' name='Location' ordinal='15' />
+                  <column datatype='string' name='misconduct_category' ordinal='16' />
+                  <column datatype='string' name='expected_outcomes' ordinal='17' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Level 1, ISAT Math'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='12'>Level 1 - ISAT Math</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='level_misconduct_combo' name='federated.1ax5jxn01y8rhd18f4ol803daaln' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ax5jxn01y8rhd18f4ol803daaln'>
+            <column caption='ISAT Exceeding Math %' datatype='real' name='[ISAT_Exceeding_Math_%]' role='measure' type='quantitative' />
+            <column-instance column='[ISAT_Exceeding_Math_%]' derivation='Avg' name='[avg:ISAT_Exceeding_Math_%:qk]' pivot='key' type='quantitative' />
+            <column caption='Expected Outcomes' datatype='string' name='[expected_outcomes]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;aligned expectations&quot;' value='Aligned Expectations' />
+                <alias key='&quot;higher than expected misconduct&quot;' value='Higher Than Expected Misconduct' />
+                <alias key='&quot;lower than expected misconduct&quot;' value='Lower Than Expected Misconduct' />
+              </aliases>
+            </column>
+            <column-instance column='[expected_outcomes]' derivation='None' name='[none:expected_outcomes:nk]' pivot='key' type='nominal' />
+            <column-instance column='[performance_level]' derivation='None' name='[none:performance_level:nk]' pivot='key' type='nominal' />
+            <column caption='Performance Level' datatype='string' name='[performance_level]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:expected_outcomes:nk]' member='&quot;aligned expectations&quot;' />
+              <groupfilter function='member' level='[none:expected_outcomes:nk]' member='&quot;higher than expected misconduct&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]'>
+            <groupfilter function='member' level='[none:performance_level:nk]' member='&quot;Level 1&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]</column>
+            <column>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='202' />
+            <format attr='text-format' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='#000000' />
+            <format attr='font-size' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='8' />
+            <format attr='font-weight' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='bold' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' />
+              <text column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]</rows>
+        <cols>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</cols>
+      </table>
+      <simple-id uuid='{3D76238B-2578-4950-9EDB-3121E360A9FC}' />
+    </worksheet>
+    <worksheet name='Level 1, ISAT Reading'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='12'>Level 1 - ISAT Reading</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='level_misconduct_combo' name='federated.1ax5jxn01y8rhd18f4ol803daaln' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ax5jxn01y8rhd18f4ol803daaln'>
+            <column caption='ISAT Exceeding Math %' datatype='real' name='[ISAT_Exceeding_Math_%]' role='measure' type='quantitative' />
+            <column caption='ISAT Exceeding Reading %' datatype='real' name='[ISAT_Exceeding_Reading_%]' role='measure' type='quantitative' />
+            <column-instance column='[ISAT_Exceeding_Math_%]' derivation='Avg' name='[avg:ISAT_Exceeding_Math_%:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ISAT_Exceeding_Reading_%]' derivation='Avg' name='[avg:ISAT_Exceeding_Reading_%:qk]' pivot='key' type='quantitative' />
+            <column caption='Expected Outcomes' datatype='string' name='[expected_outcomes]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;aligned expectations&quot;' value='Aligned Expectations' />
+                <alias key='&quot;higher than expected misconduct&quot;' value='Higher Than Expected Misconduct' />
+                <alias key='&quot;lower than expected misconduct&quot;' value='Lower Than Expected Misconduct' />
+              </aliases>
+            </column>
+            <column-instance column='[expected_outcomes]' derivation='None' name='[none:expected_outcomes:nk]' pivot='key' type='nominal' />
+            <column-instance column='[performance_level]' derivation='None' name='[none:performance_level:nk]' pivot='key' type='nominal' />
+            <column caption='Performance Level' datatype='string' name='[performance_level]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:expected_outcomes:nk]' member='&quot;aligned expectations&quot;' />
+              <groupfilter function='member' level='[none:expected_outcomes:nk]' member='&quot;higher than expected misconduct&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]'>
+            <groupfilter function='member' level='[none:performance_level:nk]' member='&quot;Level 1&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]</column>
+            <column>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Reading_%:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='202' />
+            <format attr='text-format' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='#000000' />
+            <format attr='font-size' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='8' />
+            <format attr='font-weight' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='bold' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' />
+              <text column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Reading_%:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Reading_%:qk]</rows>
+        <cols>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</cols>
+      </table>
+      <simple-id uuid='{AF54F66A-515C-47CF-A608-6D4E48E5F2D5}' />
+    </worksheet>
+    <worksheet name='Level 3, ISAT Math'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='12'>Level 3 - ISAT Math</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='level_misconduct_combo' name='federated.1ax5jxn01y8rhd18f4ol803daaln' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ax5jxn01y8rhd18f4ol803daaln'>
+            <column caption='ISAT Exceeding Math %' datatype='real' name='[ISAT_Exceeding_Math_%]' role='measure' type='quantitative' />
+            <column-instance column='[ISAT_Exceeding_Math_%]' derivation='Avg' name='[avg:ISAT_Exceeding_Math_%:qk]' pivot='key' type='quantitative' />
+            <column caption='Expected Outcomes' datatype='string' name='[expected_outcomes]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;aligned expectations&quot;' value='Aligned Expectations' />
+                <alias key='&quot;higher than expected misconduct&quot;' value='Higher Than Expected Misconduct' />
+                <alias key='&quot;lower than expected misconduct&quot;' value='Lower Than Expected Misconduct' />
+              </aliases>
+            </column>
+            <column-instance column='[expected_outcomes]' derivation='None' name='[none:expected_outcomes:nk]' pivot='key' type='nominal' />
+            <column-instance column='[performance_level]' derivation='None' name='[none:performance_level:nk]' pivot='key' type='nominal' />
+            <column caption='Performance Level' datatype='string' name='[performance_level]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:expected_outcomes:nk]' member='&quot;aligned expectations&quot;' />
+              <groupfilter function='member' level='[none:expected_outcomes:nk]' member='&quot;lower than expected misconduct&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]'>
+            <groupfilter function='member' level='[none:performance_level:nk]' member='&quot;Level 3&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]</column>
+            <column>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' scope='rows' value='false' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='202' />
+            <format attr='text-format' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' value='n#,##0.00;-#,##0.00' />
+            <format attr='vertical-align' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' value='top' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='#000000' />
+            <format attr='font-size' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='8' />
+            <format attr='font-weight' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='bold' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' />
+              <text column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]</rows>
+        <cols>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</cols>
+      </table>
+      <simple-id uuid='{8803B5B5-00D1-4724-BB1D-0C480EE31C40}' />
+    </worksheet>
+    <worksheet name='Level 3, ISAT Reading'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='12'>Level 3 - ISAT Reading</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='level_misconduct_combo' name='federated.1ax5jxn01y8rhd18f4ol803daaln' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ax5jxn01y8rhd18f4ol803daaln'>
+            <column caption='ISAT Exceeding Math %' datatype='real' name='[ISAT_Exceeding_Math_%]' role='measure' type='quantitative' />
+            <column caption='ISAT Exceeding Reading %' datatype='real' name='[ISAT_Exceeding_Reading_%]' role='measure' type='quantitative' />
+            <column-instance column='[ISAT_Exceeding_Math_%]' derivation='Avg' name='[avg:ISAT_Exceeding_Math_%:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ISAT_Exceeding_Reading_%]' derivation='Avg' name='[avg:ISAT_Exceeding_Reading_%:qk]' pivot='key' type='quantitative' />
+            <column caption='Expected Outcomes' datatype='string' name='[expected_outcomes]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;aligned expectations&quot;' value='Aligned Expectations' />
+                <alias key='&quot;higher than expected misconduct&quot;' value='Higher Than Expected Misconduct' />
+                <alias key='&quot;lower than expected misconduct&quot;' value='Lower Than Expected Misconduct' />
+              </aliases>
+            </column>
+            <column-instance column='[expected_outcomes]' derivation='None' name='[none:expected_outcomes:nk]' pivot='key' type='nominal' />
+            <column-instance column='[performance_level]' derivation='None' name='[none:performance_level:nk]' pivot='key' type='nominal' />
+            <column caption='Performance Level' datatype='string' name='[performance_level]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:expected_outcomes:nk]' member='&quot;aligned expectations&quot;' />
+              <groupfilter function='member' level='[none:expected_outcomes:nk]' member='&quot;lower than expected misconduct&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]'>
+            <groupfilter function='member' level='[none:performance_level:nk]' member='&quot;Level 3&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]</column>
+            <column>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Reading_%:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='202' />
+            <format attr='text-format' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Math_%:qk]' value='n#,##0.00;-#,##0.00' />
+            <format attr='text-format' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Reading_%:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='#000000' />
+            <format attr='font-size' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='8' />
+            <format attr='font-weight' field='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' value='bold' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' />
+              <text column='[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Reading_%:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ax5jxn01y8rhd18f4ol803daaln].[avg:ISAT_Exceeding_Reading_%:qk]</rows>
+        <cols>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</cols>
+      </table>
+      <simple-id uuid='{836146CF-A152-48C3-A429-7A76C0562C1D}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='82708' id='7' param='horz' type-v2='layout-flow' w='86134' x='13441' y='9383'>
+            <zone h='82708' id='5' type-v2='layout-basic' w='86134' x='13441' y='9383'>
+              <zone h='41353' id='3' name='Level 3, ISAT Math' w='43066' x='13441' y='9383'>
+                <zone-style>
+                  <format attr='border-color' value='#499894' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='5' />
+                  <format attr='margin' value='5' />
+                </zone-style>
+              </zone>
+              <zone h='41355' id='10' name='Level 3, ISAT Reading' w='43068' x='56507' y='9383'>
+                <zone-style>
+                  <format attr='border-color' value='#499894' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='4' />
+                  <format attr='margin' value='5' />
+                </zone-style>
+              </zone>
+              <zone h='41355' id='12' name='Level 1, ISAT Math' w='43066' x='13441' y='50736'>
+                <zone-style>
+                  <format attr='border-color' value='#499894' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='4' />
+                  <format attr='margin' value='5' />
+                </zone-style>
+              </zone>
+              <zone h='41353' id='14' name='Level 1, ISAT Reading' w='43068' x='56507' y='50738'>
+                <zone-style>
+                  <format attr='border-color' value='#499894' />
+                  <format attr='border-style' value='solid' />
+                  <format attr='border-width' value='4' />
+                  <format attr='margin' value='5' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone forceUpdate='true' h='8311' id='17' type-v2='text' w='99150' x='425' y='1072'>
+            <formatted-text>
+              <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='18'>Average ISAT Performance by Misconduct Outcomes</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+              <format attr='background-color' value='#dfedeb' />
+            </zone-style>
+          </zone>
+          <zone h='89545' id='18' param='vert' type-v2='layout-flow' w='13016' x='425' y='9383' />
+          <zone forceUpdate='true' h='6837' id='21' type-v2='text' w='86134' x='13441' y='92091'>
+            <formatted-text>
+              <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Analysis based on Chicago Public Schools data. Misconduct categorized relative to performance tier; results reflect associations, not causation.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='border-color' value='#a0cbe8' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='4' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone fixed-size='626' forceUpdate='true' h='88070' id='19' is-fixed='true' type-v2='text' w='12646' x='691' y='10054'>
+          <formatted-text>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Student misconduct was identified as a key differentiating factor across schools.</run>
+            <run>Æ&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Rather than displaying raw misconduct rates, this dashboard groups schools based on whether misconduct levels are higher or lower than expected within their performance tier.</run>
+            <run>Æ&#10;&#10;</run>
+            <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Across both Level 1 and Level 3 schools, deviations in misconduct are associated with substantial differences in ISAT performance, even when attendance and other institutional factors remain relatively consistent.</run>
+          </formatted-text>
+          <zone-style>
+            <format attr='border-color' value='#499894' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='4' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1400' minheight='1400' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='23' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97856' id='22' param='vert' type-v2='layout-flow' w='99150' x='425' y='1072'>
+                <zone forceUpdate='true' h='8311' id='17' type-v2='text' w='99150' x='425' y='1072'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='18'>Average ISAT Performance by Misconduct Outcomes</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                    <format attr='background-color' value='#dfedeb' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41353' id='3' is-fixed='true' name='Level 3, ISAT Math' w='43066' x='13441' y='9383'>
+                  <zone-style>
+                    <format attr='border-color' value='#499894' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='5' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41355' id='10' is-fixed='true' name='Level 3, ISAT Reading' w='43068' x='56507' y='9383'>
+                  <zone-style>
+                    <format attr='border-color' value='#499894' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='4' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='626' forceUpdate='true' h='88070' id='19' type-v2='text' w='12646' x='691' y='10054'>
+                  <formatted-text>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Student misconduct was identified as a key differentiating factor across schools.</run>
+                    <run>Æ&#10;</run>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Rather than displaying raw misconduct rates, this dashboard groups schools based on whether misconduct levels are higher or lower than expected within their performance tier.</run>
+                    <run>Æ&#10;&#10;</run>
+                    <run fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Across both Level 1 and Level 3 schools, deviations in misconduct are associated with substantial differences in ISAT performance, even when attendance and other institutional factors remain relatively consistent.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#499894' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='4' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41355' id='12' is-fixed='true' name='Level 1, ISAT Math' w='43066' x='13441' y='50736'>
+                  <zone-style>
+                    <format attr='border-color' value='#499894' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='4' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41353' id='14' is-fixed='true' name='Level 1, ISAT Reading' w='43068' x='56507' y='50738'>
+                  <zone-style>
+                    <format attr='border-color' value='#499894' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='4' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='6837' id='21' type-v2='text' w='86134' x='13441' y='92091'>
+                  <formatted-text>
+                    <run fontalignment='1' fontcolor='#000000' fontname='Benton Sans Book' fontsize='10'>Analysis based on Chicago Public Schools data. Misconduct categorized relative to performance tier; results reflect associations, not causation.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#a0cbe8' />
+                    <format attr='border-style' value='solid' />
+                    <format attr='border-width' value='4' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{C3250E34-974B-4283-ABF2-650830FE89E3}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' show-side-pane='false' source-height='44'>
+    <window class='worksheet' name='Level 3, ISAT Math'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <selection-collection>
+          <node-selection select-tuples='false'>
+            <oriented-node-reference orientation='horizontal'>
+              <node-reference>
+                <fields>
+                  <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</field>
+                </fields>
+                <multibucket>
+                  <bucket>&quot;aligned expectations&quot;</bucket>
+                </multibucket>
+              </node-reference>
+              <page-reference />
+            </oriented-node-reference>
+          </node-selection>
+        </selection-collection>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</field>
+            <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6EF5F6C5-A07B-4200-8EEB-13996AD6F5E6}' />
+    </window>
+    <window class='worksheet' name='Level 3, ISAT Reading'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</field>
+            <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4786F8E0-D08F-4CF3-A0CB-111C784B0C44}' />
+    </window>
+    <window class='worksheet' name='Level 1, ISAT Math'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <selection-collection>
+          <node-selection select-tuples='false'>
+            <oriented-node-reference orientation='horizontal'>
+              <node-reference>
+                <fields>
+                  <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</field>
+                </fields>
+                <multibucket>
+                  <bucket>&quot;higher than expected misconduct&quot;</bucket>
+                </multibucket>
+              </node-reference>
+              <page-reference />
+            </oriented-node-reference>
+          </node-selection>
+        </selection-collection>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</field>
+            <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{408CA769-8276-43C2-A808-4CDC1F393F3E}' />
+    </window>
+    <window class='worksheet' name='Level 1, ISAT Reading'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:expected_outcomes:nk]</field>
+            <field>[federated.1ax5jxn01y8rhd18f4ol803daaln].[none:performance_level:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{24A06B6F-91BE-41BC-9EED-3A05CFD3233E}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Level 1, ISAT Math'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Level 1, ISAT Reading'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Level 3, ISAT Math'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Level 3, ISAT Reading'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='21' />
+      <simple-id uuid='{9827B3B0-4797-4A5C-8401-1020CE70639D}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      RK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Level 1, ISAT Math' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAG/klEQVR4nO3cT0hUawPH8d85M+M45Z9qDDVdhAUpkUS1sNq+i6hF4L5FRLRo3apVm6K7
+      ahO0eC1on1DtCgYCV1K00qAiadGYMf5JTWd0zjnv4uKQZNDlvt0Z7+/7ARc6z5HnwfPV5zkM
+      BkmSJAJMhfWeAFBPBABrmwJIkkTsiOBkUwBxHCuO43rNBfjHsQWCNQKANQKANQKANQKANQKA
+      NQKANQKANQKANQKANQKAtXS9J/Arvn+TXhiGSpJEcRwrSRKFYagw3NzxxmuSFARB7Zrvvwcg
+      bZMAoijSx48f1d7ernw+r9nZWZXLZaVSKVWrVfX09NRu6iRJ9OnTJ6XTaQVBoJ07d6qlpUXf
+      vn3Tly9ftGvXLu3Zs6fOK0KjaPgAkiTR3Nyc2traal9ra2tTPp9XEASanp5WtVpVU1NTbXwY
+      hurs7KxFEcexoihSR0cH73bFJg2/F1hZWVEQBMrlcpL+3NJs3OyLi4uK41iZTKY2PooiVatV
+      zc/Pa2FhQVEUKQxDtbe3s/XBDxr6jojjWKVSSS0tLapWq6pWq4qiSHEca2ZmRuVyWd3d3QqC
+      oHZNOp1WZ2enduzYoSRJ9Pnz5zquAI2uobdAcRwrm81qeXlZlUpF6+vrWltb09LSknK5nNra
+      2jbd/Buy2ayCIFBzc7MWFxfrMHNsFw0dQDqdVldXlyRpeXlZ5XJZ2WxWxWJRURRpdXVVQRAo
+      n89reXlZqVRKmUxGpVJJTU1NqlQqam1tVRRFtYNzFEVaX19XPp9nSwQF3/9blCiKJEmpVKpu
+      E/qZjceYQRBseswp/Tnf7x97bhx6wzCsrWVjbRtjwjDc8q8HvGybAIDfgT0ArP2tM0A1ilSN
+      eK7+M9lMmm1Wg/tbASwsrejL3NL/ay7/Oof2dylFAA2NLRCsEQCsEQCsEQCsEQCsEQCsEQCs
+      EQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCs
+      EQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCs
+      EQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCs
+      EQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQCsEQD+sjiOFcfxT1+PokhJktQ+
+      T5JEURT9E1P7y9L1ngAa0+Liou7du6dKpaLV1VUNDw/r+PHjKhQKevHihZqamnT27FkdO3as
+      ds3a2poePHigmZkZpdNpXb16VbOzsxoZGVE6nVZvb68uXryodLpxbrvGmQkaSqVS0YULF9TZ
+      2alSqaSHDx9q3759mpiY0PXr15XJZDb9lpeksbEx9fT06PLly0qSRGEY6u7du7p27ZpaW1s1
+      MjKiyclJDQ4O1mlVP2ILhC3t3btX3d3diqJIhUJBBw4c0Nu3b5XP5zU6OqqnT59qbW2tNj5J
+      Ek1MTCiXy+n+/ft69eqV4jhWFEXKZDIKw1D9/f368OFDHVf1IwLAT83NzenmzZvK5XI6f/68
+      vn79qjdv3ujw4cOSpDt37tTGxnGs6elpFYtFnTp1Ss+fP9fY2JjOnTunGzdu6NatWxodHVW1
+      Wq3XcrbEFghbKpfLun37tq5cuaK+vj5JUnd3t44cOVL7ePnyZW18GIbq6+vTiRMnNDAwoFwu
+      p0KhoEuXLuno0aOKokhPnjxRT09PvZa0JQLAll6/fq1cLqdisahisaiOjg719/fr2bNnKhQK
+      WllZUW9vr9bX1/Xo0SMNDw9raGhIjx8/1sLCgsbHx3X69GlNTU2pWCxqdXVVU1NTOnPmTL2X
+      tkmQfHeS2XhUlUqlfuni0sKSvswt/Z6Z/Qsc2t+lVLg9d5nz8/OanJysHXTz+bwGBgZUKpU0
+      Pj6u5uZmnTx5UtlsVu/evdPBgwcVhqHev3+viYkJ7d+/X4ODg5qbm9P4+LiCINDQ0JB2795d
+      55VtRgC/0XYOwAU/HVgjAFjjELxNLf/3P0qWPtd7Gg0pfeiscmf/+KWx/AWANQKANQKANQKA
+      NQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKA
+      NQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKA
+      NQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKA
+      NQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKANQKA
+      NQKANQKANQKAtf8BzYQZQwNsivEAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Level 1, ISAT Reading' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAHjklEQVR4nO3bS0jU6x/H8c9vnJuaR81LOl2oNkaUlGRBgbRy0YXgtAgKIgraRdGqRZyl
+      UQhCmLQoik6cWvwLgiI58ofTJsr+FRkeSEzCS4XXyZlmdG6//+Jw5MSZLnBOztT3/dqpz8j3
+      Wbx9nt/gOK7rugKM8uR6ACCXCACmfRCA67riRgRLPgggk8kok8nkahZg3nEFgmkEANMIAKYR
+      AEwjAJhGADCNAGAaAcA0AoBpBADTCACmeXM9wOckk0nFYjE5jqOioiJ5vV4lk0nF43FJksfj
+      UXFxsRzHmXtNJpNRNBpVKpVSSUmJvF6vZmZmlEgk5tZ7PLSPbyCAS5cuKRKJKJ1Oy+Px6MiR
+      I7pz5456enpUVVWl8vJy7dmzRwUFBZL++I/Wu3fv6unTpyorK1N9fb3q6+t1/vx5FRUVaWJi
+      QuvWrdOuXbuIAJL7F6lUyk2lUm4+yWQyruv+MVtra6v75s0b99y5c+7g4GDW9aOjo25bW5ub
+      SCQ++B1//p6pqSm3paXlg5/Drrw/ARKJhLq7u9Xb26tQKKTKykpNTk7q3r17WrBggRoaGrRs
+      2bK59QMDA4rFYrpw4YJisZh2796t5cuXa3x8XE+ePFFPT4+2bt0qrzfvt4558E3cAVzXVWFh
+      od69e6dkMqlDhw6psbFRixcvVltbmyKRyNza2dlZBQIB7dy5Uzt27FB7e/sHn3EoLCzUxMQE
+      H/yBpG8ggEAgoKamJu3fv19+v199fX2qrq5WXV2dGhsbtXTpUoXD4bn1S5Yskd/vVygUUl1d
+      nUpKSpROp1VZWanm5mYdPnxYjx8/ViwWy+GukC/y+h4wMzOj1tZW1dTUKJVK6fXr19q2bZvO
+      nj2rYDCoTCajSCSi2tpadXZ2qrS0VBs3bpQktbe3y+PxqLa2Vi9fvtTNmzdVW1ur8fFx1dTU
+      KBgM5nh3yAeO+5e7QDqdlqS5d1RyzXVdxWIxTU9Py3EclZeXy+/3K5FIKBwOy3VdVVRUyOfz
+      KZFIyHEc+Xw+pVIpjYyMyOPxKBQKyXEcRSIRRaNRBQIBlZWV8QwASXkeAPC15f0zAPA1/aN7
+      wLvojKaiM//WLN+dZdWl8niczy9EzvyjALr+N6Cff+35t2b57vzy048qDvpzPQY+gSsQTCMA
+      mEYAMI0AYBoBwDQCgGkEANMIAKYRAEwjAJhGADCNAGAaAcA0AoBpBADTCACmEQBMIwCYRgAw
+      jQBgGgHANAKAaQQA0wgAphEATCMAmEYAMI0AYBoBwDQCgGkEANMIAKYRAEwjAJhGADCNAGAa
+      AcA0AoBpBADTCACmEQBMIwCYRgAwjQBgGgHANAKAaQQA0wgAphEATCMAmEYAMI0AYBoBwDQC
+      gGkEANMIAKYRAEwjAJhGADCNAGAaAcA0AoBpBADTCACmEQBMIwCYRgAwjQBgGgHANAKAaQQA
+      0wgAphEATCMAmEYAMI0AYBoBwDQCgGkEANO8uR4A+WtsbEx9fX0qKirSmjVr5PP55LquhoeH
+      VVZWppKSko++bnp6WitXrpQkTU5Oqre3V8XFxVq7dq38fv98buOTOAGQ1cjIiC5fvqx4PK5n
+      z57pxo0bisfjunLlik6ePKkXL15kfd3s7KwuXryojo4OpdNphcNhdXR0KJFIaGJiQu/fv5/n
+      nXwaJwCyqqys1NGjR+X3+/X27Vtdu3ZNjuOoqalJFRUVKigo+NtrXNdVV1eX6uvr1d3dLUnq
+      6urS9u3b1dDQMN9b+CKcAMgqEAjI7/drZGRE7e3tam5uVjAY1IoVK+T1Zv+7OTw8rMHBQW3e
+      vHnue8+fP1dXV5dOnDihlpYWTU5OztcWvggnAD7q/v37unXrlo4fP67q6upPrk0mk7p69arW
+      r1+v/v5+jY2NaWhoSD6fT/v27VNVVZUePHigzs5O7d27d5528HmcAMhqdHRUt2/f1qlTp7Ro
+      0SI5jpN1neu6mp2dlSRt2bJFyWRSr1690tTUlEZHR1VXV6eBgQH5/X4tXLhwPrfwRTgBkFVf
+      X5/C4bBOnz4tSVq1apU2bdqk69evq7+/X4WFhXr06JEOHDigtrY2HTt2TE1NTZKkeDyuoaEh
+      bdiwQatXr9aZM2f08OFDRaNRHTx4MJfb+hvHdV33zy/S6bQkZX3AyeY/v/2un3/t+TqTfQd+
+      +elHFQfz5y2/XMlkMpqamlJpaelHnx9yJb+mwXfJ4/GooqIi12NkxTMATOME+EYl+/8rpWZy
+      PUZe8vwQUkFo/RetJYBv1Oxvp+RG3uZ6jLzkrdumwi8MgCsQTCMAmEYAMI0AYBoBwDQCgGkE
+      ANMIAKYRAEwjAJhGADCNAGAaAcA0AoBpBADTCACmEQBMIwCYRgAwjQBgGgHANAKAaQQA0wgA
+      phEATCMAmEYAMI0AYBoBwDQCgGkEANMIAKYRAEwjAJhGADCNAGAaAcA0AoBpBADTCACmEQBM
+      IwCYRgAwjQBgGgHANAKAaQQA0wgAphEATCMAmEYAMI0AYBoBwDQCgGkEANMIAKYRAEwjAJhG
+      ADCNAGAaAcA0AoBpBADTCACmEQBMIwCYRgAwjQBgGgHANAKAaQQA0wgAphEATPs/Ps7WSCYB
+      V6cAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Level 3, ISAT Math' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAGBUlEQVR4nO3cvW9TWR7G8ef6+iY4DhPHNi+RAhES9SylpxlaQAiJaiQKaqhX2n+AmgJR
+      rJBA0CFRUVJsS4/TUxiCBsU4iuPYxi/n3ilWsSaDhkQDM3byfD/lyZH1s5RvfM6V4ijLskyA
+      qdy0BwCmiQBgjQBgjQBgjQBgjQBgjQBgjQBgjQBgjQBgjQBgjQBgjQBgjQBgjQBgLT/tAQ4j
+      yzJlWaZcbn+vaZpK0r71vb1pmiqKIuVyOUVRNFn/4354m/kABoOBNjc3JUnnzp2brIcQ1Gg0
+      tLi4qNOnT0/Wx+Oxms2mcrmcRqORisWilpeX1e12tbm5qVKppHK5/I+/D8ymmQ9gOByqWq2q
+      3W5P1rIsU6vVUqlU0mg02rc/n89rZWVFURQpTVNtbGyoVCophKBqtTr51ACkIxDAyZMnNR6P
+      9631ej3lcjmdOHHiiwCiKNJoNFKv11O321W5XFYul9PS0pJ2d3cJAPscucNwCEFbW1taWFjQ
+      eDxWCEEhhC/27d0Z/hgI8HtHLoA0TTU3N6dut6tOp6N+v6/hcLhvT5IkKpVKOnPmjHZ2dsT/
+      /ePPzPwRaGtrS4PBQLu7u4qiaPKLLUn9fl87OzsqFAra3t5WHMeK41jb29vK5/Maj8ean59X
+      mqZqtVr6/PmzQggajUaqVCo8DYKiWf9alBDCvr/gcRwriiJJ+x+P7p3toyhSCGHyGDSfz09e
+      Z8/vH4/C28wHAPydOAPA2jfdAbIwUhrGB280lUtOcMyacd8UwGi3pWH71+81y7FTXP1RiuJp
+      j4Gv4AgEawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQA
+      awQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQA
+      awQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQA
+      awQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQA
+      awQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQA
+      awQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQAawQA
+      awSAQwshKE3TaY/xXeWnPQBm33A41JMnT/Tx40clSaLbt2/r/PnzkqQ0TfXixQvV63UlSaJK
+      paI7d+5oMBjo2bNnWl9f1+PHj6f8Dv4cAeBA6+vrKpfLunv37hc/G41GqtfrunfvnuI41v37
+      99VsNrWxsaErV66o2+1OYeLDIwB8VZZlevPmjQqFgh4+fKizZ8/q2rVrKhaLkqQkSXTp0iU9
+      evRIS0tLKhQKOnXqlFZXV6c8+eFwB8CBOp2OkiTRjRs3FELQy5cvlWWZpP8fgfr9vtbW1lSp
+      VBTHsQaDwZQnPjwCwIEuXryoarWqtbU1Xb58We12exJAt9vVu3fvdP36dV29elXz8/NqNBpT
+      nvjwOALhq6IoUq1W04MHD/Tp0yc1Gg3VajU1m029evVKt27d0sLCgp4+faq5uTm9f/9eN2/e
+      1OvXr9VoNFSv1/X8+XPVajVduHBh2m/nC1G2l/JfMGx/1LD96/ec51gprv6oKBdPe4xvlmWZ
+      2u223r59q2q1qtXVVaVpqk6no+XlZQ0GA3348EEhBK2srGhxcVGtVku9Xm/yGpVKZXJvmCUE
+      8Dc6LgEcZ9wBYI07wBHV2ukpTf/yh/exNp/k9UNx/lB7CeCI+s9//6dP7d7BGw39/K81/fuX
+      nw61lyMQrBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEA
+      rBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArBEA
+      rBEArBEArBEArBEArBEArBEArBEArBEArBEArBEArP0GU8Wtw+d19Y8AAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Level 3, ISAT Reading' width='192'>
+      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
+      RK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>

@@ -1,0 +1,449 @@
+"School_ID","Name_of_School","Elementary_Schools","performance_level","Leaders_Score","Teachers_Score","Parent_Engagement_Score","Average_Student_Attendance","misconduct_rate","Average_Teacher_Attendance","ISAT_Exceeding_Math_%","ISAT_Exceeding_Reading_%","Latitude","Longitude","Neighborhood","Location","misconduct_category","expected_outcomes"
+610005,Charles Evans Hughes Elementary School,ES,Level 3,NDA,NDA,NDA,"94%",0.0,"95%",12.2,4.7,41.86049033,-87.73177486,North Lawndale,"(41.86049033, -87.73177486)",low misconduct,lower than expected misconduct
+610515,Disney Ii Magnet School,ES,Level 1,"75","53","62","97%",0.0,"97%",57.8,52.0,41.95048055,-87.73060545,Irving Park,"(41.95048055, -87.73060545)",low misconduct,aligned expectations
+610132,Edgar Allan Poe Elementary Classical School,ES,Level 1,"27","41","55","98%",0.0,"97%",78.8,79.6,41.70261965,-87.60645552,Pullman,"(41.70261965, -87.60645552)",low misconduct,aligned expectations
+610040,Henry D Lloyd Elementary School,ES,Level 3,NDA,NDA,"48","96%",0.0,"97%",23.5,10.5,41.91883022,-87.74847861,Belmont Cragin,"(41.91883022, -87.74847861)",low misconduct,lower than expected misconduct
+610066,James E Mcdade Elementary Classical School,ES,Level 1,NDA,NDA,"61","96%",0.0,"94%",73.3,74.1,41.73451387,-87.61917677,Chatham,"(41.73451387, -87.61917677)",low misconduct,aligned expectations
+610177,Mark Skinner Elementary School,ES,Level 1,NDA,NDA,NDA,"97%",0.0,"95%",77.2,73.0,41.87913069,-87.65937102,Near West Side,"(41.87913069, -87.65937102)",low misconduct,aligned expectations
+610002,Thomas Hoyne Elementary School,ES,Level 1,"67","66",NDA,"95%",0.0,"95%",23.4,14.0,41.73330693,-87.5681905,Calumet Heights,"(41.73330693, -87.5681905)",low misconduct,aligned expectations
+609829,John C Burroughs Elementary School,ES,Level 2,"71","53","50","96%",0.2,"96%",25.9,16.0,41.8288631,-87.69249318,Brighton Park,"(41.8288631, -87.69249318)",low misconduct,no extremes
+609792,Newton Bateman Elementary School,ES,Level 2,"25","34","52","96%",0.2,"97%",21.7,16.1,41.95823045,-87.70218806,Irving Park,"(41.95823045, -87.70218806)",low misconduct,no extremes
+610290,Benjamin E Mays Elementary Academy,ES,Level 2,"41","37",NDA,"96%",0.3,"97%",17.4,9.6,41.77256081,-87.64612737,Englewood,"(41.77256081, -87.64612737)",low misconduct,no extremes
+610175,Beulah Shoesmith Elementary School,ES,Level 2,"37","41","49","95%",0.3,"95%",10.8,19.6,41.80432122,-87.59392226,Kenwood,"(41.80432122, -87.59392226)",low misconduct,no extremes
+609959,John Charles Haines Elementary School,ES,Level 1,"42","48","43","98%",0.3,"96%",45.0,25.7,41.84993116,-87.63378596,Armour Square,"(41.84993116, -87.63378596)",low misconduct,aligned expectations
+610207,John H Vanderpoel Elementary Magnet School,ES,Level 2,NDA,NDA,"55","97%",0.3,"96%",17.7,24.1,41.72078152,-87.66558526,Beverly,"(41.72078152, -87.66558526)",low misconduct,no extremes
+610298,Lenart Elementary Regional Gifted Center,ES,Level 1,"50","63","52","97%",0.3,"98%",88.0,86.4,41.74715024,-87.62800231,Chatham,"(41.74715024, -87.62800231)",low misconduct,aligned expectations
+610099,Norwood Park Elementary School,ES,Level 1,"31","32","57","96%",0.3,"96%",50.5,39.0,41.98818136,-87.80299207,Norwood Park,"(41.98818136, -87.80299207)",low misconduct,aligned expectations
+609896,Thomas Drummond Elementary School,ES,Level 1,NDA,NDA,"58","95%",0.3,"97%",34.0,34.0,41.91588634,-87.67449563,Logan Square,"(41.91588634, -87.67449563)",low misconduct,aligned expectations
+610350,Robert A Black Magnet Elementary School,ES,Level 1,NDA,NDA,"55","96%",0.4,"94%",20.1,21.0,41.72965645,-87.57660534,Calumet Heights,"(41.72965645, -87.57660534)",low misconduct,aligned expectations
+610220,Thomas J Waters Elementary School,ES,Level 1,NDA,NDA,"52","96%",0.4,"95%",27.2,28.5,41.96434835,-87.69136881,Lincoln Square,"(41.96434835, -87.69136881)",low misconduct,aligned expectations
+610295,Thomas J Higgins Elementary Community Academy,ES,Level 1,NDA,NDA,"49","95%",0.5,"95%",19.1,9.8,41.68100687,-87.64702985,West Pullman,"(41.68100687, -87.64702985)",low misconduct,aligned expectations
+610131,Ambrose Plamondon Elementary School,ES,Level 2,NDA,NDA,"45","97%",0.6,"97%",12.3,11.4,41.86028668,-87.69250468,North Lawndale,"(41.86028668, -87.69250468)",low misconduct,no extremes
+610060,Andrew Jackson Elementary Language Academy,ES,Level 1,NDA,NDA,NDA,"97%",0.7,"96%",70.4,62.7,41.87432724,-87.66097599,Near West Side,"(41.87432724, -87.66097599)",low misconduct,aligned expectations
+609820,Augustus H Burley Elementary School,ES,Level 1,NDA,NDA,"59","97%",0.7,"95%",54.2,53.3,41.93796493,-87.66985204,Lake View,"(41.93796493, -87.66985204)",low misconduct,aligned expectations
+610352,Durkin Park Elementary School,ES,Level 1,"88","74","53","95%",0.7,"96%",22.0,16.3,41.73886352,-87.72991927,Ashburn,"(41.73886352, -87.72991927)",low misconduct,aligned expectations
+609797,Jacob Beidler Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",0.7,"97%",14.3,5.1,41.88529401,-87.70581859,East Garfield Park,"(41.88529401, -87.70581859)",low misconduct,no extremes
+610182,Hannah G Solomon Elementary School,ES,Level 1,"75","62","52","96%",0.8,"96%",52.4,42.8,41.99397007,-87.72407991,North Park,"(41.99397007, -87.72407991)",low misconduct,aligned expectations
+610029,Rodolfo Lozano Bilingual & International Center Elementary School,ES,Level 2,NDA,NDA,"45","95%",0.9,"96%",9.3,11.3,41.90891372,-87.66505758,West Town,"(41.90891372, -87.66505758)",low misconduct,no extremes
+610230,Wildwood Elementary School,ES,Level 1,"55","45","55","96%",1.0,"96%",52.9,33.2,42.00747007,-87.77837089,Forest Glen,"(42.00747007, -87.77837089)",low misconduct,aligned expectations
+610120,Ferdinand Peck Elementary School,ES,Level 1,"32","37","44","96%",1.2,"97%",23.2,13.8,41.78792632,-87.71922211,West Elsdon,"(41.78792632, -87.71922211)",low misconduct,aligned expectations
+609974,Hawthorne Elementary Scholastic Academy,ES,Level 1,"90","84","58","97%",1.2,"97%",75.1,66.0,41.94228994,-87.65767253,Lake View,"(41.94228994, -87.65767253)",low misconduct,aligned expectations
+610070,James B Mcpherson Elementary School,ES,Level 2,NDA,NDA,"52","97%",1.2,"96%",15.4,15.9,41.96784758,-87.67632505,Lincoln Square,"(41.96784758, -87.67632505)",low misconduct,no extremes
+610109,William Bishop Owen Scholastic Academy Elementary School,ES,Level 1,"51","47","58","97%",1.2,"95%",28.4,29.0,41.74287191,-87.70571301,Ashburn,"(41.74287191, -87.70571301)",low misconduct,aligned expectations
+609922,Belmont-Cragin Elementary School,ES,Level 2,"45","53","55","95%",1.3,"97%",11.0,11.0,41.92559567,-87.76984337,Belmont Cragin,"(41.92559567, -87.76984337)",low misconduct,no extremes
+610217,James Ward Elementary School,ES,Level 1,"63","56","48","98%",1.3,"97%",51.1,23.8,41.84395162,-87.63531815,Armour Square,"(41.84395162, -87.63531815)",low misconduct,aligned expectations
+610081,Mark Sheridan Elementary Math & Science Academy,ES,Level 1,"59","63","55","97%",1.3,"97%",47.2,38.3,41.84437293,-87.64131399,Bridgeport,"(41.84437293, -87.64131399)",low misconduct,aligned expectations
+610274,James Weldon Johnson Elementary School,ES,Level 2,"63","66","51","95%",1.4,"98%",8.9,5.0,41.86183983,-87.7031756,North Lawndale,"(41.86183983, -87.7031756)",low misconduct,no extremes
+609866,John C Coonley Elementary School,ES,Level 1,"65","56","58","96%",1.4,"97%",45.3,39.0,41.95554905,-87.68380195,North Center,"(41.95554905, -87.68380195)",low misconduct,aligned expectations
+610329,Orozco Fine Arts & Sciences Elementary School,ES,Level 1,NDA,NDA,"50","98%",1.4,"96%",30.2,17.4,41.85778248,-87.67519253,Lower West Side,"(41.85778248, -87.67519253)",low misconduct,aligned expectations
+610155,Sauganash Elementary School,ES,Level 1,NDA,NDA,NDA,"96%",1.5,"95%",49.1,34.5,41.99117332,-87.74599137,Forest Glen,"(41.99117332, -87.74599137)",low misconduct,aligned expectations
+609854,Frederic Chopin Elementary School,ES,Level 1,"97","99","49","97%",1.7,"96%",57.6,47.6,41.89674048,-87.68890154,West Town,"(41.89674048, -87.68890154)",low misconduct,aligned expectations
+609912,James B Farnsworth Elementary School,ES,Level 2,"63","59","55","94%",1.7,"96%",30.7,25.6,41.9798092,-87.76610809,Jefferson Park,"(41.9798092, -87.76610809)",low misconduct,no extremes
+610138,Pulaski International Academy Elmentary School,ES,Level 1,"26","23","47","96%",1.7,"96%",24.2,19.4,41.91851374,-87.68380061,Logan Square,"(41.91851374, -87.68380061)",low misconduct,aligned expectations
+610039,Carl Von Linne Elementary School,ES,Level 1,"37","44","50","96%",1.8,"96%",24.8,15.1,41.94001885,-87.70259825,Avondale,"(41.94001885, -87.70259825)",low misconduct,aligned expectations
+610353,Calmeca Academy Of Fine Arts And Dual Language,ES,Level 2,"64","55","51","97%",1.9,"97%",13.9,10.3,41.82440547,-87.71160875,Brighton Park,"(41.82440547, -87.71160875)",low misconduct,no extremes
+610089,John B Murphy Elementary School,ES,Level 1,NDA,NDA,"58","96%",1.9,"96%",22.0,20.7,41.95005034,-87.71682949,Irving Park,"(41.95005034, -87.71682949)",low misconduct,aligned expectations
+610191,Stone Elementary Scholastic Academy,ES,Level 1,NDA,NDA,"55","96%",1.9,"96%",45.7,44.7,41.99536777,-87.68475636,West Ridge,"(41.99536777, -87.68475636)",low misconduct,aligned expectations
+609794,Thomas A Edison Regional Gifted Center Elementary School,ES,Level 1,NDA,NDA,"55","97%",1.9,"96%",79.0,88.4,41.9711433,-87.70962725,Albany Park,"(41.9711433, -87.70962725)",low misconduct,aligned expectations
+610038,Abraham Lincoln Elementary School,ES,Level 1,"65","70","56","96%",2.0,"96%",69.7,64.4,41.92449696,-87.64452163,Lincoln Park,"(41.92449696, -87.64452163)",low misconduct,aligned expectations
+610203,Enrico Tonti Elementary School,ES,Level 2,"47","54","49","96%",2.1,"97%",17.5,13.0,41.78750499,-87.70814201,Gage Park,"(41.78750499, -87.70814201)",low misconduct,no extremes
+609939,Frank L Gillespie Elementary School,ES,Level 2,NDA,NDA,NDA,"92%",2.1,"96%",7.6,5.6,41.72529635,-87.62368165,Roseland,"(41.72529635, -87.62368165)",low misconduct,no extremes
+610165,Franz Peter Schubert Elementary School,ES,Level 3,"32","26","47","96%",2.1,"97%",10.6,10.2,41.93038593,-87.76115305,Belmont Cragin,"(41.93038593, -87.76115305)",low misconduct,lower than expected misconduct
+609803,James G Blaine Elementary School,ES,Level 1,NDA,NDA,"40","96%",2.1,"96%",61.3,50.1,41.95080812,-87.66495825,Lake View,"(41.95080812, -87.66495825)",low misconduct,aligned expectations
+610095,Walter L Newberry Math & Science Academy Elementary School,ES,Level 1,"41","44","54","95%",2.1,"96%",46.2,35.9,41.91397435,-87.64601501,Lincoln Park,"(41.91397435, -87.64601501)",low misconduct,aligned expectations
+609884,William E Dever Elementary School,ES,Level 1,"37","36","50","96%",2.1,"96%",31.5,27.9,41.94254335,-87.813168,Dunning,"(41.94254335, -87.813168)",low misconduct,aligned expectations
+610041,Josephine C Locke Elementary School,ES,Level 1,"44","45","47","96%",2.2,"95%",21.1,15.6,41.93176301,-87.79564085,Montclare,"(41.93176301, -87.79564085)",low misconduct,aligned expectations
+610185,Adlai E Stevenson Elementary School,ES,Level 2,NDA,NDA,"47","96%",2.3,"95%",18.3,15.5,41.74711093,-87.73170248,Ashburn,"(41.74711093, -87.73170248)",low misconduct,no extremes
+609836,Arthur E Canty Elementary School,ES,Level 1,"49","47","66","96%",2.3,"96%",47.4,34.2,41.94799245,-87.8293319,Dunning,"(41.94799245, -87.8293319)",low misconduct,aligned expectations
+610105,Oriole Park Elementary School,ES,Level 1,NDA,NDA,"60","97%",2.3,"96%",75.1,54.7,41.97851501,-87.81209057,Norwood Park,"(41.97851501, -87.81209057)",low misconduct,aligned expectations
+609863,Christopher Columbus Elementary School,ES,Level 1,NDA,NDA,"54","96%",2.4,"97%",42.0,30.5,41.89958139,-87.68190167,West Town,"(41.89958139, -87.68190167)",low misconduct,aligned expectations
+609909,Edward Everett Elementary School,ES,Level 2,"47","45",NDA,"95%",2.4,"98%",13.6,13.6,41.83154196,-87.68127322,Mckinley Park,"(41.83154196, -87.68127322)",low misconduct,no extremes
+609876,Nathan S Davis Elementary School,ES,Level 1,NDA,NDA,"48","95%",2.4,"96%",16.2,9.2,41.8218786,-87.70022859,Brighton Park,"(41.8218786, -87.70022859)",low misconduct,aligned expectations
+609944,Virgil Grissom Elementary School,ES,Level 2,"69","87",NDA,"96%",2.5,"96%",22.0,17.7,41.66245712,-87.55334334,Hegewisch,"(41.66245712, -87.55334334)",low misconduct,no extremes
+610317,Brighton Park Elementary School,ES,Level 1,NDA,NDA,NDA,"96%",2.6,"96%",18.6,11.4,41.82391375,-87.69204069,Brighton Park,"(41.82391375, -87.69204069)",low misconduct,aligned expectations
+610158,Harriet E Sayre Elementary Language Academy,ES,Level 2,NDA,NDA,"44","96%",2.6,"97%",19.6,17.3,41.9141236,-87.79875667,Austin,"(41.9141236, -87.79875667)",low misconduct,no extremes
+609874,Everett Mckinley Dirksen Elementary School,ES,Level 1,NDA,NDA,NDA,"96%",2.7,"96%",32.8,25.5,41.97368728,-87.84105162,Ohare,"(41.97368728, -87.84105162)",low misconduct,aligned expectations
+609921,Telpochcalli Elementary School,ES,Level 3,"82","69","55","95%",2.7,"95%",8.4,7.3,41.84797834,-87.6966316,South Lawndale,"(41.84797834, -87.6966316)",low misconduct,lower than expected misconduct
+609973,Emiliano Zapata Elementary Academy,ES,Level 2,"73","79","46","97%",2.8,"97%",21.6,13.7,41.84139181,-87.73434997,South Lawndale,"(41.84139181, -87.73434997)",low misconduct,no extremes
+609880,Stephen Decatur Classical Elementary School,ES,Level 1,"99","99","52","96%",2.8,"95%",93.6,93.6,42.00930696,-87.70465502,West Ridge,"(42.00930696, -87.70465502)",low misconduct,aligned expectations
+609808,Alex Haley Elementary Academy,ES,Level 2,NDA,NDA,"47","95%",2.9,"95%",11.6,1.9,41.68663682,-87.63359476,Roseland,"(41.68663682, -87.63359476)",low misconduct,no extremes
+609852,Eliza Chappell Elementary School,ES,Level 1,"56","48","50","95%",2.9,"97%",19.6,17.6,41.975867,-87.68325438,Lincoln Square,"(41.975867, -87.68325438)",low misconduct,aligned expectations
+610216,John A Walsh Elementary School,ES,Level 2,NDA,NDA,"48","95%",2.9,"95%",17.4,12.5,41.85484214,-87.64804964,Lower West Side,"(41.85484214, -87.64804964)",low misconduct,no extremes
+610082,Mount Greenwood Elementary School,ES,Level 1,NDA,NDA,NDA,"96%",2.9,"96%",39.5,39.2,41.69574845,-87.70577383,Mount Greenwood,"(41.69574845, -87.70577383)",low misconduct,aligned expectations
+610235,Ella Flagg Young Elementary School,ES,Level 2,NDA,NDA,"44","94%",3.0,"95%",9.1,8.0,41.90678358,-87.76717934,Austin,"(41.90678358, -87.76717934)",low misconduct,no extremes
+610078,Inter-American Elementary Magnet School,ES,Level 1,NDA,NDA,"51","96%",3.0,"96%",27.6,21.3,41.94897646,-87.65153745,Lake View,"(41.94897646, -87.65153745)",low misconduct,aligned expectations
+610147,Philip Rogers Elementary School,ES,Level 1,"75","64","53","96%",3.0,"95%",34.3,28.3,42.01526618,-87.69714858,West Ridge,"(42.01526618, -87.69714858)",low misconduct,aligned expectations
+609994,William G Hibbard Elementary School,ES,Level 2,NDA,NDA,"49","97%",3.0,"97%",19.3,15.3,41.97036267,-87.71036214,Albany Park,"(41.97036267, -87.71036214)",low misconduct,no extremes
+610009,Galileo Math & Science Scholastic Academy Elementary School,ES,Level 1,"56","33","49","95%",3.1,"97%",26.5,22.3,41.87124634,-87.65340205,Near West Side,"(41.87124634, -87.65340205)",low misconduct,aligned expectations
+610124,Harold Washington Elementary School,ES,Level 2,NDA,NDA,"47","96%",3.1,"96%",16.0,13.1,41.72853492,-87.59629327,Burnside,"(41.72853492, -87.59629327)",low misconduct,no extremes
+610312,Mary E Mcdowell Elementary School,ES,Level 2,"74","53",NDA,"96%",3.1,"96%",21.0,16.1,41.7331047,-87.58960096,Calumet Heights,"(41.7331047, -87.58960096)",low misconduct,no extremes
+610284,New Field Elementary School,ES,Level 2,NDA,NDA,"51","96%",3.1,"96%",23.2,10.9,42.00767533,-87.67315753,Rogers Park,"(42.00767533, -87.67315753)",low misconduct,no extremes
+610107,James Otis Elementary School,ES,Level 1,"92","94","54","96%",3.2,"97%",21.8,11.1,41.89179703,-87.66538928,West Town,"(41.89179703, -87.66538928)",low misconduct,aligned expectations
+609954,John Milton Gregory Elementary School,ES,Level 1,"66","59","49","95%",3.2,"95%",24.2,19.5,41.87071468,-87.71867323,East Garfield Park,"(41.87071468, -87.71867323)",low misconduct,aligned expectations
+610024,Lazaro Cardenas Elementary School,ES,Level 1,"62","58","52","96%",3.2,"99%",26.3,15.8,41.8485071,-87.71598119,South Lawndale,"(41.8485071, -87.71598119)",low misconduct,aligned expectations
+609834,Little Village Elementary School,ES,Level 1,"45","43","47","97%",3.2,"97%",11.3,11.4,41.84368588,-87.71735516,South Lawndale,"(41.84368588, -87.71735516)",low misconduct,aligned expectations
+610197,Mancel Talcott Elementary School,ES,Level 1,"53","55","51","96%",3.2,"97%",25.6,20.8,41.89243235,-87.67370499,West Town,"(41.89243235, -87.67370499)",low misconduct,aligned expectations
+610305,George Leland Elementary School,ES,Level 3,"68","77","60","93%",3.3,"95%",46.2,20.0,41.87382439,-87.75571809,Austin,"(41.87382439, -87.75571809)",low misconduct,lower than expected misconduct
+609920,Gerald Delgado Kanoon Elementary Magnet School,ES,Level 3,"61","43","47","96%",3.3,"96%",8.0,6.6,41.85077575,-87.70507547,South Lawndale,"(41.85077575, -87.70507547)",low misconduct,lower than expected misconduct
+609901,Edgebrook Elementary School,ES,Level 1,"66","70","56","97%",3.4,"97%",60.2,56.8,41.99946016,-87.7618211,Forest Glen,"(41.99946016, -87.7618211)",low misconduct,aligned expectations
+609851,Thomas Chalmers Specialty Elementary School,ES,Level 3,"88","78",NDA,"94%",3.4,"97%",2.1,4.9,41.8664078,-87.69526079,North Lawndale,"(41.8664078, -87.69526079)",low misconduct,lower than expected misconduct
+610090,Phillip Murray Elementary Language Academy,ES,Level 2,NDA,NDA,"56","96%",3.5,"96%",35.0,36.0,41.79852501,-87.59330352,Hyde Park,"(41.79852501, -87.59330352)",low misconduct,no extremes
+610097,William P Nixon Elementary School,ES,Level 2,NDA,NDA,"46","96%",3.5,"96%",11.2,9.6,41.91959342,-87.73138368,Hermosa,"(41.91959342, -87.73138368)",low misconduct,no extremes
+610088,Wolfgang A Mozart Elementary School,ES,Level 2,NDA,NDA,"50","95%",3.6,"96%",12.0,11.0,41.92092734,-87.72192541,Logan Square,"(41.92092734, -87.72192541)",low misconduct,no extremes
+609774,Louisa May Alcott Elementary School,ES,Level 1,"56","57","60","97%",3.7,"97%",52.6,46.1,41.92984626,-87.64633949,Lincoln Park,"(41.92984626, -87.64633949)",low misconduct,aligned expectations
+610046,Mary Lyon Elementary School,ES,Level 2,NDA,NDA,"45","96%",3.7,"97%",29.5,23.7,41.93417898,-87.77713699,Belmont Cragin,"(41.93417898, -87.77713699)",low misconduct,no extremes
+610135,Portage Park Elementary School,ES,Level 2,NDA,NDA,"48","94%",3.7,"96%",22.9,21.1,41.9570151,-87.76100593,Portage Park,"(41.9570151, -87.76100593)",low misconduct,no extremes
+609995,Rufus M Hitch Elementary School,ES,Level 1,"65","70","55","95%",3.7,"97%",29.5,24.7,41.98367756,-87.77908614,Norwood Park,"(41.98367756, -87.77908614)",low misconduct,aligned expectations
+610226,Socorro Sandoval Elementary School,ES,Level 3,NDA,NDA,"44","96%",3.7,"97%",15.9,9.1,41.79235177,-87.71102417,Gage Park,"(41.79235177, -87.71102417)",low misconduct,lower than expected misconduct
+610228,John Greenleaf Whittier Elementary School,ES,Level 3,NDA,NDA,NDA,"95%",3.8,"97%",6.3,3.9,41.85050786,-87.67342126,Lower West Side,"(41.85050786, -87.67342126)",low misconduct,lower than expected misconduct
+609952,Nathanael Greene Elementary School,ES,Level 2,NDA,NDA,"48","96%",3.8,"96%",23.2,20.2,41.82966356,-87.67145551,Mckinley Park,"(41.82966356, -87.67145551)",low misconduct,no extremes
+610173,Jesse Sherwood Elementary School,ES,Level 2,NDA,NDA,"51","92%",3.9,"96%",25.7,12.9,41.7907728,-87.6322812,Englewood,"(41.7907728, -87.6322812)",low misconduct,no extremes
+610133,Laura S Ward Elementary School,ES,Level 3,NDA,NDA,NDA,"93%",3.9,"98%",14.2,6.9,41.88845002,-87.71752405,Humboldt Park,"(41.88845002, -87.71752405)",low misconduct,lower than expected misconduct
+609817,Lyman A Budlong Elementary School,ES,Level 2,"44","41","50","95%",3.9,"96%",26.6,23.7,41.97572652,-87.69660443,Lincoln Square,"(41.97572652, -87.69660443)",low misconduct,no extremes
+609842,Rachel Carson Elementary School,ES,Level 2,"26","36","50","98%",3.9,"98%",19.4,12.2,41.79325514,-87.68783576,Gage Park,"(41.79325514, -87.68783576)",low misconduct,no extremes
+609855,Walter S Christopher Elementary School,ES,Level 3,"72","64","52","86%",4.0,"94%",13.3,5.7,41.8016744,-87.68564411,Gage Park,"(41.8016744, -87.68564411)",low misconduct,lower than expected misconduct
+609828,Jonathan Burr Elementary School,ES,Level 1,"53","63","56","96%",4.3,"97%",29.1,22.2,41.91233061,-87.66864691,West Town,"(41.91233061, -87.66864691)",low misconduct,aligned expectations
+609988,Patrick Henry Elementary School,ES,Level 1,"68","45","52","95%",4.3,"96%",12.5,12.3,41.95896179,-87.71566829,Irving Park,"(41.95896179, -87.71566829)",low misconduct,aligned expectations
+610254,Dvorak Technology Academy,ES,Level 3,"4","13",NDA,"94%",4.4,"95%",11.0,10.4,41.85885599,-87.71574626,North Lawndale,"(41.85885599, -87.71574626)",low misconduct,lower than expected misconduct
+609925,Joseph Kellman Corporate Community Elementary School,ES,Level 2,"37","50","59","95%",4.4,"96%",13.3,10.5,41.87119309,-87.70078311,East Garfield Park,"(41.87119309, -87.70078311)",low misconduct,no extremes
+609782,John J Audubon Elementary School,ES,Level 1,"60","65","61","96%",4.5,"97%",45.3,34.8,41.94509808,-87.68107885,North Center,"(41.94509808, -87.68107885)",low misconduct,aligned expectations
+610101,William B Ogden Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",4.5,"97%",40.8,39.9,41.90003152,-87.62928901,Near North Side,"(41.90003152, -87.62928901)",low misconduct,no extremes
+610243,John Calhoun North Elementary School,ES,Level 1,"79","88","43","96%",4.6,"97%",32.8,14.4,41.87822115,-87.69755292,East Garfield Park,"(41.87822115, -87.69755292)",low misconduct,aligned expectations
+609996,Charles N Holden Elementary School,ES,Level 2,"53","51","54","95%",4.7,"96%",16.7,11.5,41.83805473,-87.65380002,Bridgeport,"(41.83805473, -87.65380002)",low misconduct,no extremes
+610063,Cyrus H Mccormick Elementary School,ES,Level 1,"61","54","52","96%",4.7,"96%",25.2,10.3,41.84224508,-87.706336,South Lawndale,"(41.84224508, -87.706336)",low misconduct,aligned expectations
+610084,Annie Keller Elementary Gifted Magnet School,ES,Level 1,"94","82","68","98%",4.9,"97%",92.8,92.3,41.69719792,-87.6972638,Mount Greenwood,"(41.69719792, -87.6972638)",low misconduct,aligned expectations
+609932,Jesse Owens Elementary Community Academy,ES,Level 2,NDA,NDA,"51","91%",4.9,"94%",50.0,13.0,41.66737294,-87.62242272,West Pullman,"(41.66737294, -87.62242272)",low misconduct,no extremes
+610179,Washington D Smyser Elementary School,ES,Level 1,NDA,NDA,NDA,"96%",4.9,"97%",36.5,27.5,41.95889037,-87.78201198,Portage Park,"(41.95889037, -87.78201198)",low misconduct,aligned expectations
+609772,Jane Addams Elementary School,ES,Level 2,"47","44","53","96%",5.0,"97%",19.3,15.9,41.69871497,-87.53301251,East Side,"(41.69871497, -87.53301251)",middle 50%,no extremes
+610093,Jane A Neil Elementary School,ES,Level 3,"40","36","52","89%",5.0,"95%",11.4,7.1,41.7384386,-87.62089767,Chatham,"(41.7384386, -87.62089767)",middle 50%,no extremes
+610117,Louis Pasteur Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",5.0,"96%",15.9,13.7,41.78688968,-87.73262962,West Elsdon,"(41.78688968, -87.73262962)",middle 50%,no extremes
+609956,Robert L Grimes Elementary School,ES,Level 1,"72","71","53","95%",5.0,"96%",22.1,18.8,41.77549238,-87.75876919,Clearing,"(41.77549238, -87.75876919)",middle 50%,no extremes
+610129,Josiah Pickard Elementary School,ES,Level 2,"32","34","48","96%",5.1,"96%",16.1,11.0,41.85287295,-87.6833397,Lower West Side,"(41.85287295, -87.6833397)",middle 50%,no extremes
+610015,Joseph Jungman Elementary School,ES,Level 2,"20","43","48","96%",5.3,"96%",7.8,6.6,41.85810053,-87.65233933,Lower West Side,"(41.85810053, -87.65233933)",middle 50%,no extremes
+610094,Louis Nettelhorst Elementary School,ES,Level 1,NDA,NDA,NDA,"96%",5.3,"96%",38.2,42.4,41.94162999,-87.64459776,Lake View,"(41.94162999, -87.64459776)",middle 50%,no extremes
+610206,Mark Twain Elementary School,ES,Level 1,"84","71","60","96%",5.3,"98%",32.3,19.8,41.79905206,-87.75896524,Garfield Ridge,"(41.79905206, -87.75896524)",middle 50%,no extremes
+609951,Ariel Elementary Community Academy,ES,Level 2,NDA,NDA,"51","96%",5.4,"96%",24.8,14.4,41.81133445,-87.5985003,Kenwood,"(41.81133445, -87.5985003)",middle 50%,no extremes
+610054,John L Marsh Elementary School,ES,Level 2,"55","48","50","96%",5.4,"96%",18.9,14.5,41.71657908,-87.55251993,South Deering,"(41.71657908, -87.55251993)",middle 50%,no extremes
+609926,Franklin Elementary Fine Arts Center,ES,Level 1,NDA,NDA,"58","96%",5.6,"95%",55.1,50.2,41.90657253,-87.6355136,Near North Side,"(41.90657253, -87.6355136)",middle 50%,no extremes
+610219,George Washington Elementary School,ES,Level 1,"80","76","52","96%",5.6,"96%",30.4,24.7,41.68810403,-87.53600985,East Side,"(41.68810403, -87.53600985)",middle 50%,no extremes
+609942,Johann W Von Goethe Elementary School,ES,Level 2,"62","69","57","96%",5.6,"97%",24.9,17.6,41.9228282,-87.69293637,Logan Square,"(41.9228282, -87.69293637)",middle 50%,no extremes
+609789,John Barry Elementary School,ES,Level 2,"34","41","51","95%",5.6,"96%",15.2,12.4,41.93251118,-87.73942514,Hermosa,"(41.93251118, -87.73942514)",middle 50%,no extremes
+610520,Lasalle Ii Magnet Elementary School,ES,Level 1,"83","79","55","95%",5.6,"95%",33.8,38.0,41.90290876,-87.67373263,West Town,"(41.90290876, -87.67373263)",middle 50%,no extremes
+610234,Richard Yates Elementary School,ES,Level 3,NDA,NDA,"51","94%",5.6,"96%",15.2,5.4,41.91502858,-87.70024324,Logan Square,"(41.91502858, -87.70024324)",middle 50%,no extremes
+610221,Daniel Webster Elementary School,ES,Level 1,"46","44","45","95%",5.7,"97%",25.9,21.0,41.86988904,-87.72748159,West Garfield Park,"(41.86988904, -87.72748159)",middle 50%,no extremes
+609910,Laughlin Falconer Elementary School,ES,Level 2,"22","30","49","96%",5.7,"97%",21.0,14.2,41.93577597,-87.74936705,Belmont Cragin,"(41.93577597, -87.74936705)",middle 50%,no extremes
+609867,Peter Cooper Elementary Dual Language Academy,ES,Level 2,NDA,NDA,NDA,"96%",5.7,"96%",9.6,10.7,41.85605839,-87.66724753,Lower West Side,"(41.85605839, -87.66724753)",middle 50%,no extremes
+610123,William Penn Elementary School,ES,Level 3,NDA,NDA,"52","92%",5.7,"95%",8.1,5.5,41.85836995,-87.72133609,North Lawndale,"(41.85836995, -87.72133609)",middle 50%,no extremes
+610122,Helen Peirce International Studies Elementary School,ES,Level 2,NDA,NDA,"47","97%",5.8,"96%",25.5,20.5,41.98342819,-87.66586537,Edgewater,"(41.98342819, -87.66586537)",middle 50%,no extremes
+610184,John Spry Elementary Community School,ES,Level 2,"52","43","46","96%",5.9,"97%",17.9,7.3,41.84815451,-87.69912725,South Lawndale,"(41.84815451, -87.69912725)",middle 50%,no extremes
+609935,Matthew Gallistel Elementary Language Academy,ES,Level 2,"49","40","50","95%",5.9,"96%",17.8,12.9,41.70682232,-87.53513861,East Side,"(41.70682232, -87.53513861)",middle 50%,no extremes
+609949,William P Gray Elementary School,ES,Level 1,NDA,NDA,"47","96%",5.9,"96%",26.1,19.4,41.94878107,-87.75715297,Portage Park,"(41.94878107, -87.75715297)",middle 50%,no extremes
+610248,Chicago Academy Elementary School,ES,Level 1,NDA,NDA,"47","96%",6.0,"96%",41.9,30.3,41.94215439,-87.77650575,Dunning,"(41.94215439, -87.77650575)",middle 50%,no extremes
+610196,George B Swift Elementary Specialty School,ES,Level 2,"61","59","49","96%",6.0,"96%",25.4,16.2,41.98915734,-87.65833342,Edgewater,"(41.98915734, -87.65833342)",middle 50%,no extremes
+609856,Henry Clay Elementary School,ES,Level 2,"24","31",NDA,"95%",6.0,"96%",17.1,12.3,41.65455937,-87.544577,Hegewisch,"(41.65455937, -87.544577)",middle 50%,no extremes
+609850,Horace Greeley Elementary School,ES,Level 1,NDA,NDA,"52","96%",6.0,"96%",26.9,16.3,41.95283701,-87.65097549,Lake View,"(41.95283701, -87.65097549)",middle 50%,no extremes
+609793,Nicholson Technology Academy,ES,Level 2,"42","39",NDA,"93%",6.0,"97%",22.6,8.9,41.7849277,-87.64748868,Englewood,"(41.7849277, -87.64748868)",middle 50%,no extremes
+609945,William C Goudy Elementary School,ES,Level 1,"65","52",NDA,"96%",6.0,"96%",30.8,23.6,41.97581137,-87.65794915,Uptown,"(41.97581137, -87.65794915)",middle 50%,no extremes
+609857,Grover Cleveland Elementary School,ES,Level 1,"51","44","49","95%",6.1,"96%",23.4,15.8,41.9520147,-87.70642927,Irving Park,"(41.9520147, -87.70642927)",middle 50%,no extremes
+609837,Andrew Carnegie Elementary School,ES,Level 3,"42","31","49","95%",6.2,"94%",21.4,20.4,41.78339577,-87.59079649,Woodlawn,"(41.78339577, -87.59079649)",middle 50%,no extremes
+609799,Alexander Graham Bell Elementary School,ES,Level 1,"51","51",NDA,"96%",6.3,"96%",64.0,57.9,41.94952795,-87.68605496,North Center,"(41.94952795, -87.68605496)",middle 50%,no extremes
+609800,Frank I Bennett Elementary School,ES,Level 3,"55","56","47","93%",6.5,"96%",13.7,8.4,41.71041656,-87.61735342,Roseland,"(41.71041656, -87.61735342)",middle 50%,no extremes
+610405,Suder Montessori Magnet Elementary School,ES,Level 1,NDA,NDA,NDA,"97%",6.5,"96%",40.7,29.2,41.88324176,-87.67764871,Near West Side,"(41.88324176, -87.67764871)",middle 50%,no extremes
+609810,Norman A Bridge Elementary School,ES,Level 2,NDA,NDA,"51","96%",6.6,"97%",27.8,18.9,41.94915063,-87.79870722,Dunning,"(41.94915063, -87.79870722)",middle 50%,no extremes
+609967,William F Finkl Elementary School,ES,Level 2,"41","56","49","95%",6.7,"97%",19.2,9.6,41.84919885,-87.68570412,Lower West Side,"(41.84919885, -87.68570412)",middle 50%,no extremes
+610142,William H Ray Elementary School,ES,Level 1,NDA,NDA,"50","95%",6.7,"95%",31.8,35.2,41.79234967,-87.59471544,Hyde Park,"(41.79234967, -87.59471544)",middle 50%,no extremes
+610195,Elizabeth H Sutherland Elementary School,ES,Level 2,NDA,NDA,"50","96%",6.8,"96%",37.2,35.7,41.71142687,-87.67678398,Beverly,"(41.71142687, -87.67678398)",middle 50%,no extremes
+610523,Edison Park Elementary School,ES,Level 1,NDA,NDA,"56","96%",6.9,"97%",27.7,32.6,41.99422812,-87.81380814,Norwood Park,"(41.99422812, -87.81380814)",middle 50%,no extremes
+610252,Robert Nathaniel Dett Elementary School,ES,Level 1,NDA,NDA,"51","94%",6.9,"95%",24.4,15.4,41.88401623,-87.68472465,Near West Side,"(41.88401623, -87.68472465)",middle 50%,no extremes
+610104,William J Onahan Elementary School,ES,Level 1,"32","39","47","96%",6.9,"96%",35.1,29.6,41.99381787,-87.79308113,Norwood Park,"(41.99381787, -87.79308113)",middle 50%,no extremes
+610033,Lasalle Elementary Language Academy,ES,Level 1,"39","43","53","97%",7.0,"98%",55.5,49.5,41.9138823,-87.63760107,Lincoln Park,"(41.9138823, -87.63760107)",middle 50%,no extremes
+610503,Frazier Prospective Ib Magnet Elementary School,ES,Level 1,"42","55","66","97%",7.2,"97%",37.6,25.4,41.86695871,-87.72631742,North Lawndale,"(41.86695871, -87.72631742)",middle 50%,no extremes
+609872,Manuel Perez Elementary School,ES,Level 1,NDA,NDA,"52","96%",7.3,"97%",14.8,8.7,41.85600113,-87.6579887,Lower West Side,"(41.85600113, -87.6579887)",middle 50%,no extremes
+609796,Jean Baptiste Beaubien Elementary School,ES,Level 1,NDA,NDA,NDA,"96%",7.4,"96%",49.1,41.8,41.97237914,-87.75752776,Jefferson Park,"(41.97237914, -87.75752776)",middle 50%,no extremes
+610157,Sidney Sawyer Elementary School,ES,Level 2,"24","29","49","97%",7.4,"96%",18.7,12.7,41.79752155,-87.70504311,Gage Park,"(41.79752155, -87.70504311)",middle 50%,no extremes
+609964,John H Hamline Elementary School,ES,Level 2,"17","33","44","94%",7.5,"96%",20.1,6.1,41.80726347,-87.66113856,New City,"(41.80726347, -87.66113856)",middle 50%,no extremes
+610119,Elizabeth Peabody Elementary School,ES,Level 2,"57","55","52","95%",7.6,"97%",9.1,5.9,41.89986912,-87.66419014,West Town,"(41.89986912, -87.66419014)",middle 50%,no extremes
+610224,West Pullman Elementary School,ES,Level 3,"57","50","47","91%",7.6,"94%",5.7,5.7,41.67666008,-87.63570683,West Pullman,"(41.67666008, -87.63570683)",middle 50%,no extremes
+610000,Julia Ward Howe Elementary School Of Excellence,ES,Level 1,"59","67","57","96%",7.7,"97%",20.6,9.3,41.89362521,-87.75943557,Austin,"(41.89362521, -87.75943557)",middle 50%,no extremes
+610363,Walt Disney Magnet Elementary School,ES,Level 1,NDA,NDA,NDA,"96%",7.7,"96%",46.0,35.7,41.95680712,-87.6461175,Uptown,"(41.95680712, -87.6461175)",middle 50%,no extremes
+610062,George B Mcclellan Elementary School,ES,Level 2,NDA,NDA,"53","93%",7.8,"96%",22.7,21.3,41.82998962,-87.64106579,Bridgeport,"(41.82998962, -87.64106579)",middle 50%,no extremes
+610213,James Wadsworth Elementary School,ES,Level 3,NDA,NDA,"47","92%",8.0,"96%",5.4,5.4,41.77812652,-87.59815597,Woodlawn,"(41.77812652, -87.59815597)",middle 50%,no extremes
+610159,Jonathan Y Scammon Elementary School,ES,Level 2,NDA,NDA,"48","96%",8.0,"95%",14.8,11.9,41.94164944,-87.73222901,Irving Park,"(41.94164944, -87.73222901)",middle 50%,no extremes
+609779,George Armstrong International Studies Elementary School,ES,Level 1,"53","45",NDA,"96%",8.1,"96%",30.4,19.5,42.01017628,-87.68446868,West Ridge,"(42.01017628, -87.68446868)",middle 50%,no extremes
+610011,Minnie Mars Jamieson Elementary School,ES,Level 1,"55","41","52","96%",8.1,"96%",37.5,23.7,41.98461372,-87.70056525,West Ridge,"(41.98461372, -87.70056525)",middle 50%,no extremes
+610141,Ravenswood Elementary School,ES,Level 2,NDA,NDA,"53","95%",8.1,"96%",18.9,13.7,41.96074129,-87.67095905,Lake View,"(41.96074129, -87.67095905)",middle 50%,no extremes
+610019,Joshua D Kershaw Elementary School,ES,Level 2,"50","59","58","95%",8.2,"96%",22.3,16.2,41.77647883,-87.64092929,Englewood,"(41.77647883, -87.64092929)",middle 50%,no extremes
+610145,Peter A Reinberg Elementary School,ES,Level 1,"60","54","47","96%",8.2,"96%",24.0,14.7,41.94300407,-87.76894541,Portage Park,"(41.94300407, -87.76894541)",middle 50%,no extremes
+609861,Henry R Clissold Elementary School,ES,Level 2,"38","51","52","95%",8.4,"97%",27.7,26.7,41.69305404,-87.6808619,Morgan Park,"(41.69305404, -87.6808619)",middle 50%,no extremes
+609966,Charles G Hammond Elementary School,ES,Level 2,NDA,NDA,"43","95%",8.5,"95%",10.1,5.8,41.85269133,-87.69627777,South Lawndale,"(41.85269133, -87.69627777)",middle 50%,no extremes
+610169,Austin O Sexton Elementary School,ES,Level 3,NDA,NDA,"46","91%",8.6,"94%",6.1,5.2,41.78517099,-87.60866927,Woodlawn,"(41.78517099, -87.60866927)",middle 50%,no extremes
+610144,Frank W Reilly Elementary School,ES,Level 2,NDA,NDA,"48","97%",8.7,"97%",15.5,9.8,41.94112155,-87.71953058,Avondale,"(41.94112155, -87.71953058)",middle 50%,no extremes
+609971,John Harvard Elementary School Of Excellence,ES,Level 2,"43","36","47","93%",8.7,"96%",13.8,7.7,41.75733472,-87.63270008,Greater Grand Crossing,"(41.75733472, -87.63270008)",middle 50%,no extremes
+610269,John T Mccutcheon Elementary School,ES,Level 2,"32","42","52","94%",8.8,"95%",19.5,10.8,41.97095968,-87.65472193,Uptown,"(41.97095968, -87.65472193)",middle 50%,no extremes
+609827,Burnside Elementary Scholastic Academy,ES,Level 2,NDA,NDA,"48","95%",8.9,"95%",15.5,14.3,41.72850759,-87.60747108,Chatham,"(41.72850759, -87.60747108)",middle 50%,no extremes
+610170,Columbia Explorers Elementary Academy,ES,Level 2,"65","72","52","95%",8.9,"97%",17.1,13.8,41.81105689,-87.70423481,Brighton Park,"(41.81105689, -87.70423481)",middle 50%,no extremes
+610067,Francis M Mckay Elementary School,ES,Level 3,"67","61","48","94%",9.1,"95%",5.7,5.7,41.76810662,-87.69174944,Chicago Lawn,"(41.76810662, -87.69174944)",middle 50%,no extremes
+609809,Lorenz Brentano Math & Science Academy Elementary School,ES,Level 2,"30","32",NDA,"95%",9.2,"98%",18.4,8.2,41.93097047,-87.69625758,Logan Square,"(41.93097047, -87.69625758)",middle 50%,no extremes
+610231,National Teachers Elementary Academy,ES,Level 1,"59","46","56","95%",9.2,"96%",16.5,12.7,41.85277255,-87.62928114,Near South Side,"(41.85277255, -87.62928114)",middle 50%,no extremes
+610249,Talman Elementary School,ES,Level 1,"85","81","57","96%",9.2,"96%",27.3,16.5,41.79407382,-87.6902983,Gage Park,"(41.79407382, -87.6902983)",middle 50%,no extremes
+609899,Christian Ebinger Elementary School,ES,Level 1,"26","62","52","96%",9.3,"95%",50.6,40.2,42.00443557,-87.81116435,Edison Park,"(42.00443557, -87.81116435)",middle 50%,no extremes
+610096,Florence Nightingale Elementary School,ES,Level 2,"68","72","48","96%",9.4,"96%",11.3,8.2,41.79774019,-87.68917624,Gage Park,"(41.79774019, -87.68917624)",middle 50%,no extremes
+610013,Pilsen Elementary Community Academy,ES,Level 1,"16","37",NDA,"96%",9.4,"97%",18.0,12.8,41.85887606,-87.6622254,Lower West Side,"(41.85887606, -87.6622254)",middle 50%,no extremes
+610110,Ida B Wells Preparatory Elementary Academy,ES,Level 3,NDA,NDA,NDA,"93%",9.5,"93%",15.3,10.1,41.82390751,-87.61978794,Douglas,"(41.82390751, -87.61978794)",middle 50%,no extremes
+609818,Luther Burbank Elementary School,ES,Level 2,NDA,NDA,"47","95%",9.8,"96%",20.6,11.3,41.91759334,-87.78266267,Belmont Cragin,"(41.91759334, -87.78266267)",middle 50%,no extremes
+609960,Nathan Hale Elementary School,ES,Level 2,"75","65","55","95%",9.8,"96%",19.3,15.6,41.78020486,-87.77661589,Clearing,"(41.78020486, -87.77661589)",middle 50%,no extremes
+609918,Eugene Field Elementary School,ES,Level 2,"21","8","44","97%",10.0,"97%",9.8,7.9,42.00966462,-87.66994862,Rogers Park,"(42.00966462, -87.66994862)",middle 50%,no extremes
+610072,Garrett A Morgan Elementary School,ES,Level 3,"46","36","47","92%",10.0,"95%",7.9,3.2,41.74124549,-87.64007166,Auburn Gresham,"(41.74124549, -87.64007166)",middle 50%,no extremes
+609929,Robert Fulton Elementary School,ES,Level 2,"53","39","45","95%",10.1,"97%",9.6,1.1,41.79754288,-87.66847093,New City,"(41.79754288, -87.66847093)",middle 50%,no extremes
+609937,John W Garvy Elementary School,ES,Level 1,"51","55","56","95%",10.2,"97%",34.4,33.5,41.97635262,-87.79619832,Norwood Park,"(41.97635262, -87.79619832)",middle 50%,no extremes
+610246,Edward Beasley Elementary Magnet Academic Center,ES,Level 1,NDA,NDA,"42","95%",10.3,"95%",26.4,21.3,41.79847228,-87.62565509,Washington Park,"(41.79847228, -87.62565509)",middle 50%,no extremes
+610127,Mary Gage Peterson Elementary School,ES,Level 1,NDA,NDA,"51","96%",10.3,"97%",35.5,27.5,41.98158041,-87.71261988,North Park,"(41.98158041, -87.71261988)",middle 50%,no extremes
+609903,Richard Edwards Elementary School,ES,Level 2,"49","49","49","95%",10.3,"97%",17.6,11.4,41.80552325,-87.72581893,Archer Heights,"(41.80552325, -87.72581893)",middle 50%,no extremes
+609989,Victor Herbert Elementary School,ES,Level 1,"48","50","50","93%",10.3,"96%",30.0,10.3,41.87984242,-87.68031236,Near West Side,"(41.87984242, -87.68031236)",middle 50%,no extremes
+609993,Agustin Lara Elementary Academy,ES,Level 1,"65","48","53","96%",10.4,"96%",11.1,9.6,41.8097569,-87.6721446,New City,"(41.8097569, -87.6721446)",middle 50%,no extremes
+609804,Daniel Boone Elementary School,ES,Level 1,"45","53","50","96%",10.5,"95%",22.0,17.6,42.00343519,-87.69750011,West Ridge,"(42.00343519, -87.69750011)",middle 50%,no extremes
+610396,Tarkington School Of Excellence Elementary School,ES,Level 2,NDA,NDA,"49","96%",10.5,"97%",13.4,9.7,41.76443483,-87.70642093,Chicago Lawn,"(41.76443483, -87.70642093)",middle 50%,no extremes
+609893,John C Dore Elementary School,ES,Level 1,"57","51","58","96%",10.8,"97%",43.8,25.3,41.78092716,-87.78764009,Clearing,"(41.78092716, -87.78764009)",middle 50%,no extremes
+610355,Mary E Courtenay Elementary Language Arts Center,ES,Level 2,NDA,NDA,"59","95%",10.8,"94%",21.2,28.6,41.9580169,-87.6718933,Lake View,"(41.9580169, -87.6718933)",middle 50%,no extremes
+610189,Joseph Stockton Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",11.0,"95%",18.3,12.4,41.9623189,-87.66388983,Uptown,"(41.9623189, -87.66388983)",middle 50%,no extremes
+610148,Cesar E Chavez Multicultural Academic Center Elementary School,ES,Level 1,"57","50","45","95%",11.1,"96%",19.8,8.4,41.80715514,-87.66600055,New City,"(41.80715514, -87.66600055)",middle 50%,no extremes
+610225,John Whistler Elementary School,ES,Level 3,"20","21","52","92%",11.1,"97%",5.4,4.1,41.68391137,-87.65534733,West Pullman,"(41.68391137, -87.65534733)",middle 50%,no extremes
+610044,James Russell Lowell Elementary School,ES,Level 2,NDA,NDA,"45","93%",11.2,"96%",10.2,8.2,41.90654684,-87.71023279,Humboldt Park,"(41.90654684, -87.71023279)",middle 50%,no extremes
+609979,Robert Healy Elementary School,ES,Level 1,NDA,NDA,NDA,"97%",11.3,"97%",45.1,29.9,41.83957045,-87.64037683,Bridgeport,"(41.83957045, -87.64037683)",middle 50%,no extremes
+610237,Ludwig Van Beethoven Elementary School,ES,Level 3,NDA,NDA,"46","94%",11.4,"95%",16.5,4.0,41.80910779,-87.62711401,Grand Boulevard,"(41.80910779, -87.62711401)",middle 50%,no extremes
+610059,Oscar F Mayer Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",11.4,"95%",18.1,17.0,41.92317657,-87.65732331,Lincoln Park,"(41.92317657, -87.65732331)",middle 50%,no extremes
+610366,Charles H Wacker Elementary School,ES,Level 2,NDA,NDA,"50","93%",11.5,"93%",17.4,15.9,41.7162148,-87.6480814,Washington Heights,"(41.7162148, -87.6480814)",middle 50%,no extremes
+610227,Eli Whitney Elementary School,ES,Level 2,NDA,NDA,NDA,"96%",11.6,"95%",15.0,9.4,41.84006197,-87.7255084,South Lawndale,"(41.84006197, -87.7255084)",middle 50%,no extremes
+610171,Arnold Mireles Elementary Academy,ES,Level 3,NDA,NDA,"48","93%",11.8,"95%",7.6,5.4,41.73168217,-87.55282373,South Chicago,"(41.73168217, -87.55282373)",middle 50%,no extremes
+610016,Kate S Kellogg Elementary School,ES,Level 2,NDA,NDA,"53","96%",12.0,"95%",24.2,30.9,41.72525315,-87.67719555,Beverly,"(41.72525315, -87.67719555)",middle 50%,no extremes
+610006,Edward N Hurley Elementary School,ES,Level 1,"43","54","49","95%",12.2,"95%",16.4,11.7,41.7667583,-87.71950804,West Lawn,"(41.7667583, -87.71950804)",middle 50%,no extremes
+610073,Ellen Mitchell Elementary School,ES,Level 1,"81","90","56","96%",12.2,"98%",30.1,27.3,41.89205482,-87.68317867,West Town,"(41.89205482, -87.68317867)",middle 50%,no extremes
+610194,Charles Sumner Math & Science Community Acad Elementary School,ES,Level 3,"30","34","48","94%",12.3,"97%",13.1,9.7,41.87084922,-87.73355414,West Garfield Park,"(41.87084922, -87.73355414)",middle 50%,no extremes
+610047,James Madison Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",12.4,"98%",14.1,5.1,41.75955224,-87.59067582,South Shore,"(41.75955224, -87.59067582)",middle 50%,no extremes
+609977,Woodlawn Community Elementary School,ES,Level 2,NDA,NDA,"59","94%",12.4,"94%",17.5,22.2,41.77339962,-87.59435584,Woodlawn,"(41.77339962, -87.59435584)",middle 50%,no extremes
+609963,Alexander Hamilton Elementary School,ES,Level 2,"59","48","57","95%",12.5,"97%",13.8,21.3,41.94524725,-87.67085683,Lake View,"(41.94524725, -87.67085683)",middle 50%,no extremes
+609781,Crispus Attucks Elementary School,ES,Level 3,"81","85",NDA,"95%",12.5,"94%",7.6,10.0,41.80214349,-87.6257474,Grand Boulevard,"(41.80214349, -87.6257474)",middle 50%,no extremes
+609888,Mary Mapes Dodge Elementary Renaissance Academy,ES,Level 2,"77","83","56","94%",12.7,"97%",29.4,16.0,41.88282068,-87.6930162,East Garfield Park,"(41.88282068, -87.6930162)",middle 50%,no extremes
+609990,South Loop Elementary School,ES,Level 1,"57","46","54","95%",12.7,"97%",54.2,48.8,41.86685634,-87.62865124,Near South Side,"(41.86685634, -87.62865124)",middle 50%,no extremes
+610111,John Palmer Elementary School,ES,Level 2,NDA,NDA,"65","96%",12.8,"95%",25.3,15.1,41.97326374,-87.73917547,Albany Park,"(41.97326374, -87.73917547)",middle 50%,no extremes
+609898,John F Eberhart Elementary School,ES,Level 3,"42","32",NDA,"95%",13.1,"96%",8.9,9.6,41.7744471,-87.70800189,Chicago Lawn,"(41.7744471, -87.70800189)",middle 50%,no extremes
+610240,Matthew A Henson Elementary School,ES,Level 3,NDA,NDA,"55","91%",13.2,"96%",3.5,1.7,41.86356038,-87.72158636,North Lawndale,"(41.86356038, -87.72158636)",middle 50%,no extremes
+609985,Helen M Hefferan Elementary School,ES,Level 2,"58","52","51","94%",13.4,"96%",25.6,19.2,41.87863685,-87.73583687,West Garfield Park,"(41.87863685, -87.73583687)",middle 50%,no extremes
+610192,Harriet Beecher Stowe Elementary School,ES,Level 3,NDA,NDA,"44","94%",13.7,"95%",3.1,2.5,41.91196584,-87.7132855,Humboldt Park,"(41.91196584, -87.7132855)",middle 50%,no extremes
+610242,Joseph Brennemann Elementary School,ES,Level 1,"41","54","53","97%",13.7,"98%",18.1,10.9,41.95997841,-87.64971223,Uptown,"(41.95997841, -87.64971223)",middle 50%,no extremes
+609849,George F Cassell Elementary School,ES,Level 2,"66","61","52","94%",13.8,"95%",24.9,24.5,41.68733881,-87.70325179,Mount Greenwood,"(41.68733881, -87.70325179)",middle 50%,no extremes
+610174,James Shields Elementary School,ES,Level 2,NDA,NDA,"50","97%",13.9,"97%",18.3,12.7,41.81593528,-87.68968453,Brighton Park,"(41.81593528, -87.68968453)",middle 50%,no extremes
+610045,Robert H Lawrence Elementary School,ES,Level 3,"35","30",NDA,"91%",14.0,"95%",2.7,3.4,41.71440176,-87.56716721,South Deering,"(41.71440176, -87.56716721)",middle 50%,no extremes
+609813,Charles S Brownell Elementary School,ES,Level 2,"20","19","48","93%",14.1,"96%",12.9,8.8,41.77163474,-87.62170972,Greater Grand Crossing,"(41.77163474, -87.62170972)",middle 50%,no extremes
+609968,Sharon Christa Mcauliffe Elementary School,ES,Level 3,NDA,NDA,"52","94%",14.2,"96%",10.4,11.0,41.91480732,-87.72389409,Hermosa,"(41.91480732, -87.72389409)",middle 50%,no extremes
+610031,Jean D Lafayette Elementary School,ES,Level 3,"80","72","52","94%",14.3,"96%",8.3,6.2,41.89940402,-87.69494543,West Town,"(41.89940402, -87.69494543)",middle 50%,no extremes
+609795,George Rogers Clark Elementary School,ES,Level 1,NDA,NDA,"47","94%",14.4,"96%",22.0,15.3,41.8678323,-87.77038158,Austin,"(41.8678323, -87.77038158)",middle 50%,no extremes
+610167,William H Seward Communication Arts Academy Elementary School,ES,Level 2,"66","63","49","96%",14.4,"96%",12.2,7.9,41.81029632,-87.66880778,New City,"(41.81029632, -87.66880778)",middle 50%,no extremes
+610139,George M Pullman Elementary School,ES,Level 2,NDA,NDA,"50","94%",14.6,"96%",14.8,17.8,41.68879566,-87.60939383,Pullman,"(41.68879566, -87.60939383)",middle 50%,no extremes
+609859,Dewitt Clinton Elementary School,ES,Level 1,"41","36",NDA,"95%",14.8,"95%",33.5,21.8,41.99256421,-87.69839748,West Ridge,"(41.99256421, -87.69839748)",middle 50%,no extremes
+610026,John H Kinzie Elementary School,ES,Level 1,NDA,NDA,"50","95%",14.9,"95%",32.6,19.7,41.78970398,-87.7791043,Garfield Ridge,"(41.78970398, -87.7791043)",middle 50%,no extremes
+610121,Washington Irving Elementary School,ES,Level 2,NDA,NDA,"48","96%",15.1,"96%",22.6,20.9,41.87161238,-87.68357939,Near West Side,"(41.87161238, -87.68357939)",middle 50%,no extremes
+609845,George Washington Carver Primary School,ES,Level 3,NDA,NDA,"52","91%",15.6,"95%",9.4,8.0,41.65367428,-87.59952683,Riverdale,"(41.65367428, -87.59952683)",middle 50%,no extremes
+610022,Joyce Kilmer Elementary School,ES,Level 2,"43","42","49","96%",15.6,"97%",22.8,15.0,42.00367622,-87.66826026,Rogers Park,"(42.00367622, -87.66826026)",middle 50%,no extremes
+610281,Adam Clayton Powell Paideia Community Academy Elementary School,ES,Level 1,"63","76","46","96%",15.7,"95%",16.8,16.5,41.76032435,-87.55673627,South Shore,"(41.76032435, -87.55673627)",middle 50%,no extremes
+610125,Irma C Ruiz Elementary School,ES,Level 2,"51","56","50","96%",15.9,"95%",10.7,12.8,41.84809742,-87.68078114,Lower West Side,"(41.84809742, -87.68078114)",middle 50%,no extremes
+610012,Edward Jenner Elementary Academy Of The Arts,ES,Level 3,"20","26","49","89%",16.0,"95%",8.2,1.3,41.90205805,-87.64101894,Near North Side,"(41.90205805, -87.64101894)",middle 50%,no extremes
+609777,Phillip D Armour Elementary School,ES,Level 2,NDA,NDA,"53","94%",16.0,"96%",10.1,8.7,41.8338821,-87.65061898,Bridgeport,"(41.8338821, -87.65061898)",middle 50%,no extremes
+610043,Joseph Lovett Elementary School,ES,Level 2,NDA,NDA,"49","95%",16.1,"95%",9.1,8.3,41.91269042,-87.78393402,Austin,"(41.91269042, -87.78393402)",middle 50%,no extremes
+610100,West Park Elementary Academy,ES,Level 3,NDA,NDA,"46","94%",16.3,"97%",10.8,6.9,41.90691024,-87.73240646,Humboldt Park,"(41.90691024, -87.73240646)",middle 50%,no extremes
+609865,Jordan Elementary Community School,ES,Level 2,"17","15","52","96%",16.4,"95%",16.9,7.1,42.01709536,-87.67779928,Rogers Park,"(42.01709536, -87.67779928)",middle 50%,no extremes
+610198,Douglas Taylor Elementary School,ES,Level 2,NDA,NDA,"42","95%",16.6,"94%",12.4,9.9,41.71544589,-87.5330074,East Side,"(41.71544589, -87.5330074)",middle 50%,no extremes
+609830,Milton Brunson Math & Science Specialty Elementary School,ES,Level 3,NDA,NDA,"47","91%",16.6,"95%",8.8,5.4,41.89767761,-87.76564297,Austin,"(41.89767761, -87.76564297)",middle 50%,no extremes
+610115,Park Manor Elementary School,ES,Level 3,"69","67","55","95%",16.6,"96%",6.2,5.7,41.76648584,-87.61150917,Greater Grand Crossing,"(41.76648584, -87.61150917)",middle 50%,no extremes
+609930,Frederick Funston Elementary School,ES,Level 3,NDA,NDA,"40","95%",16.8,"95%",12.2,5.8,41.91762127,-87.71692852,Logan Square,"(41.91762127, -87.71692852)",middle 50%,no extremes
+609938,Joseph E Gary Elementary School,ES,Level 2,"29","17","45","96%",16.8,"96%",14.3,7.6,41.83709246,-87.71870452,South Lawndale,"(41.83709246, -87.71870452)",middle 50%,no extremes
+609897,Charles W Earle Elementary School,ES,Level 2,NDA,NDA,"53","94%",16.9,"95%",9.8,5.6,41.78230211,-87.66777712,West Englewood,"(41.78230211, -87.66777712)",middle 50%,no extremes
+610232,Williams Multiplex Elementary School,ES,Level 2,NDA,NDA,"50","92%",17.0,"96%",24.3,27.9,41.84403809,-87.62859008,Douglas,"(41.84403809, -87.62859008)",middle 50%,no extremes
+610271,Jensen Elementary Scholastic Academy,ES,Level 2,"43","40","46","93%",17.2,"95%",20.2,11.7,41.87384239,-87.70224149,East Garfield Park,"(41.87384239, -87.70224149)",middle 50%,no extremes
+609904,Edward K Ellington Elementary School,ES,Level 2,NDA,NDA,"49","93%",17.4,"97%",16.1,8.0,41.885506,-87.76655157,Austin,"(41.885506, -87.76655157)",middle 50%,no extremes
+610023,William H King Elementary School,ES,Level 3,NDA,NDA,NDA,"92%",17.7,"95%",10.6,8.4,41.87186209,-87.68875632,Near West Side,"(41.87186209, -87.68875632)",middle 50%,no extremes
+610205,Lyman Trumbull Elementary School,ES,Level 3,NDA,NDA,"50","94%",17.8,"95%",14.2,13.5,41.97621644,-87.6697616,Edgewater,"(41.97621644, -87.6697616)",middle 50%,no extremes
+609969,Bret Harte Elementary School,ES,Level 3,NDA,NDA,"47","94%",17.9,"95%",27.5,21.9,41.7934746,-87.58686328,Hyde Park,"(41.7934746, -87.58686328)",middle 50%,no extremes
+609870,Daniel J Corkery Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",18.1,"97%",13.6,8.2,41.84559878,-87.73122946,South Lawndale,"(41.84559878, -87.73122946)",middle 50%,no extremes
+610362,Medgar Evers Elementary School,ES,Level 1,NDA,NDA,"56","95%",18.1,"96%",17.3,14.8,41.7156643,-87.63926881,Washington Heights,"(41.7156643, -87.63926881)",middle 50%,no extremes
+609900,George W Curtis Elementary School,ES,Level 3,NDA,NDA,"68","94%",18.2,"98%",10.1,3.8,41.68544575,-87.62166148,Roseland,"(41.68544575, -87.62166148)",middle 50%,no extremes
+609853,Salmon P Chase Elementary School,ES,Level 2,"25","27",NDA,"95%",18.5,"96%",17.1,11.0,41.91801539,-87.69454144,Logan Square,"(41.91801539, -87.69454144)",middle 50%,no extremes
+610238,Carrie Jacobs Bond Elementary School,ES,Level 2,"39","32","53","92%",18.8,"94%",7.9,5.6,41.76538639,-87.65305514,Englewood,"(41.76538639, -87.65305514)",middle 50%,no extremes
+610034,Lawndale Elementary Community Academy,ES,Level 3,NDA,NDA,NDA,"91%",18.8,"95%",3.3,4.0,41.86298683,-87.71300615,North Lawndale,"(41.86298683, -87.71300615)",middle 50%,no extremes
+610126,John J Pershing Elementary Humanities Magnet,ES,Level 1,"70","78",NDA,"96%",19.2,"97%",54.9,39.2,41.83803465,-87.61334083,Douglas,"(41.83803465, -87.61334083)",middle 50%,no extremes
+610017,Maria Saucedo Elementary Scholastic Academy,ES,Level 1,NDA,NDA,"43","97%",19.4,"97%",24.3,16.0,41.84796859,-87.69728712,South Lawndale,"(41.84796859, -87.69728712)",middle 50%,no extremes
+610077,Donald Morrill Math & Science Elementary School,ES,Level 3,"35","32","44","93%",19.6,"95%",10.0,5.7,41.78428993,-87.68851192,Chicago Lawn,"(41.78428993, -87.68851192)",middle 50%,no extremes
+610010,Friedrich Ludwig Jahn Elementary School,ES,Level 2,NDA,NDA,"50","95%",19.9,"95%",23.9,15.2,41.93924404,-87.67577282,North Center,"(41.93924404, -87.67577282)",middle 50%,no extremes
+610367,Oscar Depriest Elementary School,ES,Level 2,"51","39","47","93%",20.0,"96%",4.8,9.8,41.87799914,-87.7662615,Austin,"(41.87799914, -87.7662615)",middle 50%,no extremes
+610180,John M Smyth Elementary School,ES,Level 3,NDA,NDA,"43","92%",20.1,"93%",6.3,3.2,41.86532347,-87.65347031,Near West Side,"(41.86532347, -87.65347031)",middle 50%,no extremes
+610354,North River Elementary School,ES,Level 2,"47","47","50","96%",20.1,"96%",19.6,13.7,41.96173669,-87.70718808,Albany Park,"(41.96173669, -87.70718808)",middle 50%,no extremes
+610032,Wendell E Green Elementary School,ES,Level 1,NDA,NDA,"53","94%",20.1,"96%",25.8,15.7,41.71931953,-87.65248591,Washington Heights,"(41.71931953, -87.65248591)",middle 50%,no extremes
+609881,Edward C Delano Elementary School,ES,Level 2,"63","79","55","93%",20.3,"95%",6.8,10.9,41.87877166,-87.72464875,West Garfield Park,"(41.87877166, -87.72464875)",middle 50%,no extremes
+610128,Marcus Moziah Garvey Elementary School,ES,Level 2,NDA,NDA,"49","94%",20.5,"96%",22.4,18.5,41.7065956,-87.64754034,Washington Heights,"(41.7065956, -87.64754034)",middle 50%,no extremes
+610114,Francis Parkman Elementary School,ES,Level 3,"20","28",NDA,"91%",20.7,"95%",4.6,3.1,41.80169919,-87.63297392,Fuller Park,"(41.80169919, -87.63297392)",middle 50%,no extremes
+610130,John T Pirie Fine Arts & Academic Center Elementary School,ES,Level 2,"43","46",NDA,"94%",20.8,"95%",10.7,20.9,41.74036711,-87.60792289,Chatham,"(41.74036711, -87.60792289)",middle 50%,no extremes
+609907,Leif Ericson Elementary Scholastic Academy,ES,Level 2,NDA,NDA,"45","95%",20.8,"95%",13.3,7.7,41.87576191,-87.71584573,East Garfield Park,"(41.87576191, -87.71584573)",middle 50%,no extremes
+610273,Ignance Paderewski Elementary Learning Academy,ES,Level 3,NDA,NDA,"46","92%",20.9,"95%",2.0,2.0,41.85094816,-87.71726618,South Lawndale,"(41.85094816, -87.71726618)",middle 50%,no extremes
+609798,Hiram H Belding Elementary School,ES,Level 2,"49","51","53","95%",21.3,"96%",27.3,21.4,41.95890499,-87.73398223,Irving Park,"(41.95890499, -87.73398223)",middle 50%,no extremes
+610037,Arthur A Libby Elementary School,ES,Level 3,NDA,NDA,"48","91%",21.6,"95%",4.8,3.9,41.79764784,-87.65996858,New City,"(41.79764784, -87.65996858)",middle 50%,no extremes
+610218,Joseph Warren Elementary School,ES,Level 2,NDA,NDA,"46","95%",21.6,"95%",13.7,14.7,41.72677474,-87.5753162,Calumet Heights,"(41.72677474, -87.5753162)",middle 50%,no extremes
+610291,Richard Henry Lee Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",21.8,"95%",15.6,7.6,41.77532831,-87.72892174,West Lawn,"(41.77532831, -87.72892174)",middle 50%,no extremes
+610074,James Monroe Elementary School,ES,Level 2,NDA,NDA,"47","95%",22.1,"96%",15.5,11.6,41.92996135,-87.71921246,Logan Square,"(41.92996135, -87.71921246)",middle 50%,no extremes
+609902,Ralph H Metcalfe Elementary Community Academy,ES,Level 3,NDA,NDA,"48","95%",22.3,"96%",18.2,12.6,41.6694559,-87.63426928,West Pullman,"(41.6694559, -87.63426928)",middle 50%,no extremes
+610209,Alessandro Volta Elementary School,ES,Level 2,"62","56","51","96%",22.5,"96%",19.9,14.2,41.97160605,-87.72464139,Albany Park,"(41.97160605, -87.72464139)",middle 50%,no extremes
+610153,William H Ryder Math & Science Specialty Elementary School,ES,Level 3,NDA,NDA,NDA,"93%",22.5,"94%",10.6,5.6,41.73536767,-87.63887904,Auburn Gresham,"(41.73536767, -87.63887904)",middle 50%,no extremes
+610188,Dunne Technology Academy,ES,Level 1,"51","59","49","95%",22.8,"96%",24.7,17.2,41.69651565,-87.63993763,Roseland,"(41.69651565, -87.63993763)",middle 50%,no extremes
+610137,Ernst Prussing Elementary School,ES,Level 2,NDA,NDA,"43","95%",23.4,"96%",31.4,24.5,41.96561054,-87.77245066,Portage Park,"(41.96561054, -87.77245066)",middle 50%,no extremes
+609972,Helge A Haugan Elementary School,ES,Level 2,"33","30","46","96%",23.4,"95%",15.2,10.2,41.96403525,-87.72316496,Albany Park,"(41.96403525, -87.72316496)",middle 50%,no extremes
+610199,Johnnie Colemon Elementary Academy,ES,Level 2,NDA,NDA,"53","96%",23.4,"95%",14.6,18.4,41.67747786,-87.65812011,West Pullman,"(41.67747786, -87.65812011)",middle 50%,no extremes
+610027,Rudyard Kipling Elementary School,ES,Level 2,NDA,NDA,"53","95%",23.4,"96%",20.9,21.2,41.72365391,-87.63948475,Washington Heights,"(41.72365391, -87.63948475)",middle 50%,no extremes
+609991,Theodore Herzl Elementary School,ES,Level 3,NDA,NDA,NDA,"91%",23.9,"97%",4.6,3.8,41.86225473,-87.71825927,North Lawndale,"(41.86225473, -87.71825927)",middle 50%,no extremes
+609895,Turner-Drew Elementary Language Academy,ES,Level 1,"75","66",NDA,"96%",24.0,"95%",24.2,23.2,41.72560849,-87.6302048,Roseland,"(41.72560849, -87.6302048)",middle 50%,no extremes
+610183,Spencer Technology Academy,ES,Level 2,"66","56","50","93%",24.1,"96%",10.7,11.0,41.88488257,-87.75048169,Austin,"(41.88488257, -87.75048169)",middle 50%,no extremes
+609826,Rosario Castellanos Elementary School,ES,Level 2,"17","31","46","96%",24.3,"97%",8.0,6.2,41.84544296,-87.71496352,South Lawndale,"(41.84544296, -87.71496352)",middle 50%,no extremes
+610068,Hanson Park Elementary School,ES,Level 2,NDA,NDA,"50","95%",24.4,"95%",14.4,11.0,41.92392771,-87.76152094,Belmont Cragin,"(41.92392771, -87.76152094)",middle 50%,no extremes
+609924,Fort Dearborn Elementary School,ES,Level 2,NDA,NDA,"47","93%",24.5,"96%",25.2,14.1,41.72966698,-87.65544435,Washington Heights,"(41.72966698, -87.65544435)",middle 50%,no extremes
+610103,Isabelle C O'Keeffe Elementary School,ES,Level 3,NDA,NDA,"40","92%",24.6,"95%",3.4,6.7,41.76861557,-87.57284299,South Shore,"(41.76861557, -87.57284299)",middle 50%,no extremes
+610098,Alfred Nobel Elementary School,ES,Level 2,"48","36","48","95%",24.8,"95%",9.7,7.1,41.90612797,-87.72993324,Humboldt Park,"(41.90612797, -87.72993324)",middle 50%,no extremes
+610277,Anthony Overton Elementary School,ES,Level 3,NDA,NDA,"52","91%",24.9,"95%",8.2,4.3,41.80557578,-87.62012252,Grand Boulevard,"(41.80557578, -87.62012252)",middle 50%,no extremes
+609862,Edward Coles Elementary Language Academy,ES,Level 2,"52","53","50","95%",24.9,"95%",16.7,5.7,41.74142687,-87.56593332,South Chicago,"(41.74142687, -87.56593332)",middle 50%,no extremes
+609790,Clara Barton Elementary School,ES,Level 3,"77","59","51","92%",25.3,"96%",8.1,5.7,41.75421962,-87.67096453,Auburn Gresham,"(41.75421962, -87.67096453)",middle 50%,no extremes
+610102,Richard J Oglesby Elementary School,ES,Level 3,"43","32","46","94%",25.4,"97%",5.1,7.5,41.75469091,-87.64550666,Auburn Gresham,"(41.75469091, -87.64550666)",middle 50%,no extremes
+609981,Phobe Apperson Hearst Elementary School,ES,Level 3,NDA,NDA,"45","92%",25.5,"96%",4.9,6.7,41.80818821,-87.74576315,Garfield Ridge,"(41.80818821, -87.74576315)",middle 50%,no extremes
+610365,Mary Mcleod Bethune Elementary School,ES,Level 3,"31","46","56","93%",25.8,"98%",6.1,4.4,41.87019518,-87.70216173,East Garfield Park,"(41.87019518, -87.70216173)",middle 50%,no extremes
+610201,Ole A Thorp Elementary Scholastic Academy,ES,Level 1,"47","57","50","96%",25.8,"96%",48.8,38.7,41.94859865,-87.77764028,Dunning,"(41.94859865, -87.77764028)",middle 50%,no extremes
+609961,Ninos Heroes Elementary Academic Center,ES,Level 2,NDA,NDA,"48","94%",25.9,"95%",14.7,9.4,41.74374969,-87.55189813,South Chicago,"(41.74374969, -87.55189813)",middle 50%,no extremes
+610293,Genevieve Melody Elementary School,ES,Level 3,NDA,NDA,NDA,"92%",26.0,"96%",4.2,6.3,41.87474954,-87.73051772,West Garfield Park,"(41.87474954, -87.73051772)",middle 50%,no extremes
+609864,John W Cook Elementary School,ES,Level 2,NDA,NDA,"45","94%",26.0,"94%",6.4,4.6,41.74526284,-87.6598119,Auburn Gresham,"(41.74526284, -87.6598119)",middle 50%,no extremes
+610061,William J & Charles H Mayo Elementary School,ES,Level 2,"52","47","50","95%",26.0,"95%",15.5,6.0,41.82732778,-87.61978251,Douglas,"(41.82732778, -87.61978251)",middle 50%,no extremes
+609885,Dewey Elementary Academy Of Fine Arts,ES,Level 3,NDA,NDA,"52","91%",26.3,"96%",3.3,0.5,41.7956493,-87.642615,New City,"(41.7956493, -87.642615)",middle 50%,no extremes
+610108,Luke O'Toole Elementary School,ES,Level 3,NDA,NDA,"45","89%",26.7,"95%",7.8,4.6,41.77418952,-87.67513395,West Englewood,"(41.77418952, -87.67513395)",middle 50%,no extremes
+610265,Benjamin Banneker Elementary School,ES,Level 3,NDA,NDA,NDA,"91%",26.9,"94%",7.9,1.5,41.77275433,-87.63729464,Englewood,"(41.77275433, -87.63729464)",middle 50%,no extremes
+609844,William W Carter Elementary School,ES,Level 3,"56","62","46","91%",27.0,"96%",6.8,5.5,41.78984129,-87.62248974,Washington Park,"(41.78984129, -87.62248974)",middle 50%,no extremes
+610193,William K New Sullivan Elementary School,ES,Level 3,"58","33","47","90%",27.3,"94%",2.9,5.8,41.7438302,-87.542891,South Chicago,"(41.7438302, -87.542891)",middle 50%,no extremes
+609947,Alexander Graham Elementary School,ES,Level 2,"30","41","48","93%",27.4,"95%",20.8,11.1,41.81329195,-87.64338051,New City,"(41.81329195, -87.64338051)",middle 50%,no extremes
+610368,Langston Hughes Elementary School,ES,Level 3,"62","48","46","90%",27.5,"96%",8.2,6.1,41.70536999,-87.62985093,Roseland,"(41.70536999, -87.62985093)",middle 50%,no extremes
+609839,Carroll-Rosenwald Specialty Elementary School,ES,Level 2,NDA,NDA,"48","95%",27.8,"96%",11.8,9.1,41.74248931,-87.696003,Ashburn,"(41.74248931, -87.696003)",middle 50%,no extremes
+610092,Henry H Nash Elementary School,ES,Level 3,NDA,NDA,NDA,"95%",27.9,"96%",7.1,6.0,41.89214724,-87.74720292,Austin,"(41.89214724, -87.74720292)",middle 50%,no extremes
+609815,Edward A Bouchet Math & Science Academy Elementary School,ES,Level 3,"53","58","50","93%",28.0,"96%",5.6,7.6,41.76086093,-87.57603849,South Shore,"(41.76086093, -87.57603849)",middle 50%,no extremes
+610342,Albert R Sabin Elementary Magnet School,ES,Level 3,NDA,NDA,NDA,"95%",28.1,"95%",18.0,12.8,41.90684338,-87.68304259,West Town,"(41.90684338, -87.68304259)",middle 50%,no extremes
+610263,John Foster Dulles Elementary School,ES,Level 2,"32","21","51","94%",28.2,"97%",9.1,3.8,41.779797,-87.61717494,Greater Grand Crossing,"(41.779797, -87.61717494)",middle 50%,no extremes
+609788,Alice L Barnard Computer Math & Science Center Elementary School,ES,Level 1,NDA,NDA,"69","96%",28.5,"95%",18.0,15.7,41.70514024,-87.65811642,Beverly,"(41.70514024, -87.65811642)",middle 50%,no extremes
+610287,Ashburn Community Elementary School,ES,Level 2,"68","70","51","96%",28.5,"97%",15.1,9.5,41.74233179,-87.70964592,Ashburn,"(41.74233179, -87.70964592)",middle 50%,no extremes
+609791,Perkins Bass Elementary School,ES,Level 3,"52","42","47","92%",28.9,"96%",5.0,6.0,41.77427377,-87.65354234,Englewood,"(41.77427377, -87.65354234)",middle 50%,no extremes
+610299,William A Hinton Elementary School,ES,Level 3,NDA,NDA,"45","92%",28.9,"95%",9.2,3.8,41.76536255,-87.6413274,Englewood,"(41.76536255, -87.6413274)",middle 50%,no extremes
+609869,Anna R. Langford Community Academy,ES,Level 2,"49","50","53","92%",29.0,"95%",12.6,7.5,41.78465652,-87.6572053,West Englewood,"(41.78465652, -87.6572053)",middle 50%,no extremes
+609917,Fernwood Elementary School,ES,Level 3,"39","50","48","93%",29.0,"96%",12.4,7.8,41.71119799,-87.6403774,Washington Heights,"(41.71119799, -87.6403774)",middle 50%,no extremes
+610313,Jose De Diego Elementary Community Academy,ES,Level 3,"60","64","53","95%",29.0,"97%",16.7,11.3,41.90531549,-87.68572005,West Town,"(41.90531549, -87.68572005)",middle 50%,no extremes
+609821,Burnham Elementary Inclusive Academy,ES,Level 1,"65","71","54","96%",29.4,"97%",36.5,22.0,41.72050221,-87.57759489,South Deering,"(41.72050221, -87.57759489)",high misconduct,higher than expected misconduct
+610283,Simon Guggenheim Elementary School,ES,Level 3,NDA,NDA,"48","91%",29.5,"93%",4.2,6.6,41.76391032,-87.64908807,Englewood,"(41.76391032, -87.64908807)",high misconduct,aligned expectations
+610251,Willa Cather Elementary School,ES,Level 1,"62","83","56","95%",29.5,"96%",20.3,20.9,41.882977,-87.69922315,East Garfield Park,"(41.882977, -87.69922315)",high misconduct,higher than expected misconduct
+609906,Robert Emmet Elementary School,ES,Level 2,NDA,NDA,"51","90%",30.1,"95%",12.9,13.3,41.88037642,-87.76327497,Austin,"(41.88037642, -87.76327497)",high misconduct,no extremes
+609833,Charles P Caldwell Academy Of Math & Science Elementary School,ES,Level 3,"28","25","44","93%",30.7,"95%",10.9,6.8,41.73922735,-87.58076569,Avalon Park,"(41.73922735, -87.58076569)",high misconduct,aligned expectations
+609975,John Hay Elementary Community Academy,ES,Level 2,NDA,NDA,"52","93%",30.8,"97%",11.9,10.0,41.89918473,-87.75585034,Austin,"(41.89918473, -87.75585034)",high misconduct,no extremes
+610152,Martha Ruggles Elementary School,ES,Level 2,NDA,NDA,"48","94%",30.9,"97%",8.7,5.5,41.75194729,-87.61802983,Greater Grand Crossing,"(41.75194729, -87.61802983)",high misconduct,no extremes
+610315,Edward White Elementary Career Academy,ES,Level 2,NDA,NDA,"51","94%",31.0,"97%",7.4,7.4,41.67233661,-87.65055321,West Pullman,"(41.67233661, -87.65055321)",high misconduct,no extremes
+610056,Roswell B Mason Elementary School,ES,Level 3,"50","36","51","92%",31.0,"95%",4.2,5.8,41.85685194,-87.73049117,North Lawndale,"(41.85685194, -87.73049117)",high misconduct,aligned expectations
+610028,Alfred David Kohn Elementary School,ES,Level 3,"21","19","47","90%",31.2,"94%",5.0,5.6,41.70485072,-87.62360199,Roseland,"(41.70485072, -87.62360199)",high misconduct,aligned expectations
+610161,Arna Wendell Bontemps Elementary School,ES,Level 3,NDA,NDA,"53","94%",31.2,"96%",7.5,4.2,41.78857298,-87.65634499,West Englewood,"(41.78857298, -87.65634499)",high misconduct,aligned expectations
+610300,Oliver S Westcott Elementary School,ES,Level 2,"47","47","46","93%",31.5,"95%",7.0,6.0,41.74884018,-87.63478949,Chatham,"(41.74884018, -87.63478949)",high misconduct,no extremes
+609887,Arthur Dixon Elementary School,ES,Level 2,NDA,NDA,NDA,"95%",32.2,"96%",22.0,15.7,41.74365776,-87.61001515,Chatham,"(41.74365776, -87.61001515)",high misconduct,no extremes
+609773,Louis A Agassiz Elementary School,ES,Level 1,NDA,NDA,"56","95%",32.6,"97%",27.5,27.5,41.93412004,-87.65619167,Lake View,"(41.93412004, -87.65619167)",high misconduct,higher than expected misconduct
+609775,John P Altgeld Elementary School,ES,Level 3,"27","35","46","92%",32.9,"96%",16.4,20.9,41.76510322,-87.6582125,West Englewood,"(41.76510322, -87.6582125)",high misconduct,aligned expectations
+610146,Paul Revere Elementary School,ES,Level 3,NDA,NDA,"49","92%",33.3,"95%",3.5,3.4,41.76422335,-87.60017165,Greater Grand Crossing,"(41.76422335, -87.60017165)",high misconduct,aligned expectations
+610316,Amelia Earhart Options For Knowledge Elementary School,ES,Level 2,"34","54",NDA,"96%",33.4,"95%",27.5,26.4,41.72613498,-87.58217727,Calumet Heights,"(41.72613498, -87.58217727)",high misconduct,no extremes
+609927,Foster Park Elementary School,ES,Level 3,"50","46","46","94%",33.6,"95%",8.0,5.7,41.7384262,-87.66813597,Auburn Gresham,"(41.7384262, -87.66813597)",high misconduct,aligned expectations
+609875,Charles R Darwin Elementary School,ES,Level 2,"31","46","49","96%",33.8,"96%",16.0,6.9,41.92334998,-87.70543099,Logan Square,"(41.92334998, -87.70543099)",high misconduct,no extremes
+609908,Esmond Elementary School,ES,Level 2,NDA,NDA,"49","93%",34.0,"96%",8.9,7.7,41.68939069,-87.66916143,Morgan Park,"(41.68939069, -87.66916143)",high misconduct,no extremes
+610339,Amos Alonzo Stagg Elementary School,ES,Level 3,"25","42","44","91%",34.3,"96%",7.7,7.8,41.75892669,-87.6492534,Englewood,"(41.75892669, -87.6492534)",high misconduct,aligned expectations
+609933,Stephen F Gale Elementary Community Academy,ES,Level 3,"33","29","45","92%",34.8,"95%",7.6,6.9,42.02106425,-87.67196481,Rogers Park,"(42.02106425, -87.67196481)",high misconduct,aligned expectations
+609955,Walter Q Gresham Elementary School,ES,Level 2,"68","57","48","96%",35.4,"95%",9.9,7.4,41.73891334,-87.64506169,Auburn Gresham,"(41.73891334, -87.64506169)",high misconduct,no extremes
+609879,Charles Gates Dawes Elementary School,ES,Level 2,"60","54","50","96%",35.6,"96%",23.1,13.6,41.74510467,-87.71738613,Ashburn,"(41.74510467, -87.71738613)",high misconduct,no extremes
+610091,Ronald Brown Elementary Community Academy,ES,Level 2,"48","45","52","94%",35.6,"96%",13.4,12.5,41.66484509,-87.63892027,West Pullman,"(41.66484509, -87.63892027)",high misconduct,no extremes
+610369,Mahalia Jackson Elementary School,ES,Level 3,NDA,NDA,"46","93%",35.7,"95%",7.6,9.2,41.73409818,-87.64675679,Auburn Gresham,"(41.73409818, -87.64675679)",high misconduct,aligned expectations
+610276,Irvin C Mollison Elementary School,ES,Level 3,NDA,NDA,"52","91%",36.1,"94%",4.8,4.3,41.81434006,-87.61658079,Grand Boulevard,"(41.81434006, -87.61658079)",high misconduct,aligned expectations
+610229,A.N. Pritzker School,ES,Level 1,NDA,NDA,NDA,"95%",36.5,"96%",37.2,34.5,41.907025,-87.67779555,West Town,"(41.907025, -87.67779555)",high misconduct,higher than expected misconduct
+610004,Countee Cullen Elementary School,ES,Level 3,NDA,NDA,NDA,"94%",36.9,"96%",9.7,8.1,41.70036107,-87.61128176,Roseland,"(41.70036107, -87.61128176)",high misconduct,aligned expectations
+609919,John Fiske Elementary School,ES,Level 3,"40","35","47","93%",37.1,"92%",4.0,4.0,41.78290934,-87.60259685,Woodlawn,"(41.78290934, -87.60259685)",high misconduct,aligned expectations
+610143,William C Reavis Math & Science Specialty Elementary School,ES,Level 3,"10","15","45","94%",37.2,"95%",5.8,10.1,41.80420101,-87.6049443,Kenwood,"(41.80420101, -87.6049443)",high misconduct,aligned expectations
+610036,Leslie Lewis Elementary School,ES,Level 3,"30","48","42","92%",37.7,"95%",4.0,5.0,41.90682528,-87.75451319,Austin,"(41.90682528, -87.75451319)",high misconduct,aligned expectations
+610266,Dumas Technology Academy,ES,Level 3,NDA,NDA,"48","93%",38.4,"96%",8.3,5.8,41.77350389,-87.60105531,Woodlawn,"(41.77350389, -87.60105531)",high misconduct,aligned expectations
+610112,Francis W Parker Elementary Community Academy,ES,Level 2,NDA,NDA,"48","92%",39.0,"95%",8.4,6.5,41.77079606,-87.6353099,Englewood,"(41.77079606, -87.6353099)",high misconduct,no extremes
+610208,Mildred I Lavizzo Elementary School,ES,Level 3,"39","30","48","92%",39.1,"95%",6.1,4.6,41.69628998,-87.62713349,Roseland,"(41.69628998, -87.62713349)",high misconduct,aligned expectations
+610055,Michael Faraday Elementary School,ES,Level 2,NDA,NDA,"50","93%",39.4,"95%",17.9,7.0,41.87974117,-87.70808199,East Garfield Park,"(41.87974117, -87.70808199)",high misconduct,no extremes
+609883,Charles S Deneen Elementary School,ES,Level 2,"15","49",NDA,"94%",39.5,"97%",9.4,6.8,41.76250359,-87.62338156,Greater Grand Crossing,"(41.76250359, -87.62338156)",high misconduct,no extremes
+610020,Francis Scott Key Elementary School,ES,Level 2,NDA,NDA,"44","92%",39.6,"94%",11.3,5.9,41.88983589,-87.76633519,Austin,"(41.88983589, -87.76633519)",high misconduct,no extremes
+610058,Horatio May Elementary Community Academy,ES,Level 3,NDA,NDA,NDA,"92%",40.0,"96%",9.4,5.6,41.87358321,-87.74931216,Austin,"(41.87358321, -87.74931216)",high misconduct,aligned expectations
+609928,Melville W Fuller Elementary School,ES,Level 3,NDA,NDA,"51","92%",40.2,"94%",3.6,1.4,41.8180061,-87.61182077,Grand Boulevard,"(41.8180061, -87.61182077)",high misconduct,aligned expectations
+610176,John D Shoop Math-Science Technical Academy Elementary School,ES,Level 3,"53","42","52","93%",40.8,"96%",12.9,8.3,41.69093337,-87.65870614,Morgan Park,"(41.69093337, -87.65870614)",high misconduct,aligned expectations
+610285,Granville T Woods Math & Science Academy Elementary School,ES,Level 2,NDA,NDA,"48","92%",41.5,"95%",11.1,6.5,41.7811649,-87.65468845,West Englewood,"(41.7811649, -87.65468845)",high misconduct,no extremes
+610268,Arthur R Ashe Elementary School,ES,Level 3,NDA,NDA,"39","88%",41.6,"93%",9.2,2.8,41.74015307,-87.60113659,Chatham,"(41.74015307, -87.60113659)",high misconduct,aligned expectations
+610279,Henry O Tanner Elementary School,ES,Level 3,NDA,NDA,NDA,"92%",43.1,"96%",6.9,4.6,41.76069854,-87.60682834,Greater Grand Crossing,"(41.76069854, -87.60682834)",high misconduct,aligned expectations
+609894,John B Drake Elementary School,ES,Level 3,"43","16","50","94%",43.3,"96%",7.7,9.5,41.84379445,-87.61776768,Douglas,"(41.84379445, -87.61776768)",high misconduct,aligned expectations
+610057,Fairfield Elementary Academy,ES,Level 3,"45","25",NDA,"93%",43.4,"93%",4.1,4.3,41.78086789,-87.69207758,Chicago Lawn,"(41.78086789, -87.69207758)",high misconduct,aligned expectations
+609941,Asa Philip Randolph Elementary School,ES,Level 3,NDA,NDA,"45","92%",43.5,"95%",13.8,4.5,41.76059741,-87.67600175,West Englewood,"(41.76059741, -87.67600175)",high misconduct,aligned expectations
+610048,George Manierre Elementary School,ES,Level 3,NDA,NDA,"42","91%",44.0,"95%",4.6,4.7,41.90825367,-87.63986347,Near North Side,"(41.90825367, -87.63986347)",high misconduct,aligned expectations
+610239,Richard J Daley Elementary Academy,ES,Level 2,"50","42","46","95%",44.2,"96%",14.4,5.3,41.80234381,-87.67224309,New City,"(41.80234381, -87.67224309)",high misconduct,no extremes
+610052,Horace Mann Elementary School,ES,Level 3,"31","24","44","93%",44.4,"95%",3.4,3.4,41.74830012,-87.57485274,South Chicago,"(41.74830012, -87.57485274)",high misconduct,aligned expectations
+609805,Scott Joplin Elementary School,ES,Level 3,"45","34","52","95%",44.5,"95%",9.8,12.2,41.74934082,-87.66932903,Auburn Gresham,"(41.74934082, -87.66932903)",high misconduct,aligned expectations
+610250,Rueben Salazar Elementary Bilingual Center,ES,Level 2,NDA,NDA,"52","95%",44.6,"96%",20.5,15.5,41.90144445,-87.63373912,Near North Side,"(41.90144445, -87.63373912)",high misconduct,no extremes
+610200,James N Thorp Elementary School,ES,Level 3,NDA,NDA,NDA,"92%",45.4,"96%",8.7,3.6,41.73331035,-87.54451462,South Chicago,"(41.73331035, -87.54451462)",high misconduct,aligned expectations
+610076,Bernhard Moos Elementary School,ES,Level 2,"34","31",NDA,"93%",45.5,"96%",24.0,7.5,41.9125311,-87.69690545,West Town,"(41.9125311, -87.69690545)",high misconduct,no extremes
+610003,Paul Cuffe Math-Science Technology Academy Elementary School,ES,Level 3,"66","83","48","94%",46.9,"95%",20.6,15.6,41.74244489,-87.65366994,Auburn Gresham,"(41.74244489, -87.65366994)",high misconduct,aligned expectations
+610021,Pablo Casals Elementary School,ES,Level 3,NDA,NDA,"42","92%",47.1,"96%",9.6,5.0,41.90447488,-87.71427105,Humboldt Park,"(41.90447488, -87.71427105)",high misconduct,aligned expectations
+609913,Elaine O Goodlow Elementary Magnet School,ES,Level 3,"35","28","46","92%",47.5,"96%",9.8,8.6,41.78125258,-87.67555599,West Englewood,"(41.78125258, -87.67555599)",high misconduct,aligned expectations
+610256,Jackie Robinson Elementary School,ES,Level 3,NDA,NDA,"45","91%",47.9,"94%",6.5,6.4,41.81735839,-87.59903174,Oakland,"(41.81735839, -87.59903174)",high misconduct,aligned expectations
+610364,William E B Dubois Elementary School,ES,Level 3,NDA,NDA,"50","93%",48.5,"94%",7.9,5.0,41.65376037,-87.61434156,Riverdale,"(41.65376037, -87.61434156)",high misconduct,aligned expectations
+609983,James Hedges Elementary School,ES,Level 2,NDA,NDA,"41","95%",48.8,"97%",12.6,6.8,41.80713406,-87.67329121,New City,"(41.80713406, -87.67329121)",high misconduct,no extremes
+609848,Ira F Aldridge Elementary School,ES,Level 3,NDA,NDA,"49","93%",49.0,"96%",7.7,7.2,41.65743243,-87.60649623,Riverdale,"(41.65743243, -87.60649623)",high misconduct,aligned expectations
+609832,Michael M Byrne Elementary School,ES,Level 3,"59","57","49","95%",51.8,"96%",23.1,24.8,41.79503029,-87.79150778,Garfield Ridge,"(41.79503029, -87.79150778)",high misconduct,aligned expectations
+609786,Avalon Park Elementary School,ES,Level 2,"32","16","46","92%",52.1,"96%",7.9,5.1,41.74826636,-87.59161761,Avalon Park,"(41.74826636, -87.59161761)",high misconduct,no extremes
+610282,Ronald E Mcnair Elementary School,ES,Level 3,"32","20","47","91%",52.8,"97%",9.8,5.6,41.8978464,-87.74674645,Austin,"(41.8978464, -87.74674645)",high misconduct,aligned expectations
+610134,Nathaniel Pope Elementary School,ES,Level 3,NDA,NDA,NDA,"92%",54.2,"96%",4.5,6.8,41.85570712,-87.70299144,North Lawndale,"(41.85570712, -87.70299144)",high misconduct,aligned expectations
+609943,Samuel Gompers Fine Arts Options Elementary School,ES,Level 2,"57","59","49","94%",54.2,"96%",13.5,8.5,41.67058298,-87.62258098,West Pullman,"(41.67058298, -87.62258098)",high misconduct,no extremes
+610030,Charles Kozminski Elementary Community Academy,ES,Level 3,NDA,NDA,"39","92%",55.6,"94%",5.0,6.1,41.7980295,-87.60246287,Hyde Park,"(41.7980295, -87.60246287)",high misconduct,aligned expectations
+609976,Stephen K Hayt Elementary School,ES,Level 1,"48","66",NDA,"96%",55.6,"96%",28.6,23.2,41.99456814,-87.6685227,Edgewater,"(41.99456814, -87.6685227)",high misconduct,higher than expected misconduct
+609811,Orville T Bright Elementary School,ES,Level 3,NDA,NDA,"41","92%",55.7,"95%",8.2,5.9,41.69973969,-87.56212104,South Deering,"(41.69973969, -87.56212104)",high misconduct,aligned expectations
+610348,Nathan R Goldblatt Elementary School,ES,Level 3,NDA,NDA,"53","93%",57.7,"96%",11.7,7.5,41.87778081,-87.73273021,West Garfield Park,"(41.87778081, -87.73273021)",high misconduct,aligned expectations
+610521,Sir Miles Davis Magnet Elementary Academy,ES,Level 3,NDA,NDA,NDA,"93%",57.8,"95%",5.9,3.2,41.77122181,-87.66656657,West Englewood,"(41.77122181, -87.66656657)",high misconduct,aligned expectations
+610085,Near North Elementary School,ES,Level 3,NDA,NDA,NDA,"80%",58.3,"95%",1.3,0.0,41.89551132,-87.66123981,West Town,"(41.89551132, -87.66123981)",high misconduct,aligned expectations
+610241,Guglielmo Marconi Elementary Community Academy,ES,Level 3,NDA,NDA,"52","92%",58.8,"97%",4.0,7.3,41.88431659,-87.73936153,West Garfield Park,"(41.88431659, -87.73936153)",high misconduct,aligned expectations
+609812,William H Brown Elementary School,ES,Level 2,"74","73","46","93%",59.0,"95%",10.2,3.2,41.88298698,-87.67071879,Near West Side,"(41.88298698, -87.67071879)",high misconduct,no extremes
+609987,Thomas A Hendricks Elementary Community Academy,ES,Level 3,NDA,NDA,"51","91%",61.8,"96%",8.5,1.0,41.81579314,-87.63370133,Fuller Park,"(41.81579314, -87.63370133)",high misconduct,aligned expectations
+610150,Betsy Ross Elementary School,ES,Level 3,NDA,NDA,"37","89%",64.1,"94%",2.5,2.0,41.78383382,-87.62365383,Washington Park,"(41.78383382, -87.62365383)",high misconduct,aligned expectations
+610347,Claremont Academy Elementary School,ES,Level 2,"62","59","46","93%",64.2,"96%",12.1,8.1,41.77753754,-87.68108634,Chicago Lawn,"(41.77753754, -87.68108634)",high misconduct,no extremes
+610053,Marquette Elementary School,ES,Level 3,NDA,NDA,"43","93%",64.6,"95%",6.8,4.6,41.77390682,-87.6970673,Chicago Lawn,"(41.77390682, -87.6970673)",high misconduct,aligned expectations
+610202,George W Tilton Elementary School,ES,Level 3,"25","44","51","91%",65.5,"95%",10.0,3.5,41.88409703,-87.73052949,West Garfield Park,"(41.88409703, -87.73052949)",high misconduct,aligned expectations
+610106,Brian Piccolo Elementary Specialty School,ES,Level 3,NDA,NDA,NDA,"91%",65.8,"95%",3.4,1.6,41.9001461,-87.73129753,Humboldt Park,"(41.9001461, -87.73129753)",high misconduct,aligned expectations
+610178,Theophilus Schmid Elementary School,ES,Level 2,NDA,NDA,"41","92%",67.1,"96%",17.1,6.7,41.71701772,-87.59689622,Pullman,"(41.71701772, -87.59689622)",high misconduct,no extremes
+610233,Elihu Yale Elementary School,ES,Level 3,NDA,NDA,"49","90%",67.2,"97%",4.5,3.2,41.76644232,-87.63209571,Greater Grand Crossing,"(41.76644232, -87.63209571)",high misconduct,aligned expectations
+610345,Carter G Woodson South Elementary School,ES,Level 3,"30","41","44","92%",70.5,"95%",4.3,2.4,41.81447955,-87.60845505,Grand Boulevard,"(41.81447955, -87.60845505)",high misconduct,aligned expectations
+610223,Daniel S Wentworth Elementary School,ES,Level 3,"31","32",NDA,"92%",73.8,"96%",5.5,1.5,41.76728177,-87.64825544,Englewood,"(41.76728177, -87.64825544)",high misconduct,aligned expectations
+610257,Morton School Of Excellence,ES,Level 1,"86","95","52","94%",73.9,"97%",16.3,8.4,41.88928666,-87.7049885,Humboldt Park,"(41.88928666, -87.7049885)",high misconduct,higher than expected misconduct
+610136,William H Prescott Elementary School,ES,Level 2,NDA,NDA,"50","94%",73.9,"98%",16.0,8.9,41.92886824,-87.66955245,Lincoln Park,"(41.92886824, -87.66955245)",high misconduct,no extremes
+610264,Walter Reed Elementary School,ES,Level 2,NDA,NDA,"47","92%",75.5,"93%",28.6,9.9,41.77839545,-87.63515406,Englewood,"(41.77839545, -87.63515406)",high misconduct,no extremes
+609806,Myra Bradwell Communications Arts & Sciences Elementary School,ES,Level 3,"52","54","49","92%",75.9,"96%",6.3,4.3,41.7543734,-87.55717881,South Shore,"(41.7543734, -87.55717881)",high misconduct,aligned expectations
+610086,Mount Vernon Elementary School,ES,Level 2,"14","19","47","93%",76.6,"94%",14.6,9.8,41.70196704,-87.64768959,Washington Heights,"(41.70196704, -87.64768959)",high misconduct,no extremes
+610187,Graeme Stewart Elementary School,ES,Level 2,NDA,NDA,"47","95%",77.0,"96%",11.9,9.7,41.96434608,-87.65605252,Uptown,"(41.96434608, -87.65605252)",high misconduct,no extremes
+610320,Ana Roque De Duprey Elementary School,ES,Level 2,NDA,NDA,"53","95%",77.5,"96%",11.1,6.2,41.90672216,-87.69300325,West Town,"(41.90672216, -87.69300325)",high misconduct,no extremes
+609986,Charles R Henderson Elementary School,ES,Level 3,NDA,NDA,"46","89%",80.6,"94%",4.8,2.6,41.79061716,-87.67192466,West Englewood,"(41.79061716, -87.67192466)",high misconduct,aligned expectations
+609819,Edmond Burke Elementary School,ES,Level 3,NDA,NDA,"48","89%",82.0,"96%",7.9,4.3,41.79679285,-87.61617809,Washington Park,"(41.79679285, -87.61617809)",high misconduct,aligned expectations
+610156,Louis Armstrong Math & Science Elementary School,ES,Level 3,NDA,NDA,"59","93%",83.4,"98%",1.7,7.8,41.87378243,-87.75920297,Austin,"(41.87378243, -87.75920297)",high misconduct,aligned expectations
+610160,Songhai Elementary Learning Institute,ES,Level 3,NDA,NDA,"46","90%",84.7,"95%",3.6,3.6,41.68086831,-87.62505762,West Pullman,"(41.68086831, -87.62505762)",high misconduct,aligned expectations
+609958,Frank W Gunsaulus Elementary Scholastic Academy,ES,Level 1,"34","14","49","97%",87.3,"96%",24.0,18.1,41.81299531,-87.69940042,Brighton Park,"(41.81299531, -87.69940042)",high misconduct,higher than expected misconduct
+609978,Wendell Smith Elementary School,ES,Level 3,"31","29","42","92%",90.0,"94%",9.4,4.2,41.70758462,-87.60468711,Pullman,"(41.70758462, -87.60468711)",high misconduct,aligned expectations
+610116,Parkside Elementary Community Academy,ES,Level 3,NDA,NDA,"42","90%",90.7,"95%",5.6,3.5,41.76856599,-87.58299131,South Shore,"(41.76856599, -87.58299131)",high misconduct,aligned expectations
+609807,Lionel Hampton Fine & Performing Arts Elementary School,ES,Level 2,NDA,NDA,"46","95%",94.9,"97%",9.4,9.4,41.75348432,-87.70875287,Ashburn,"(41.75348432, -87.70875287)",high misconduct,no extremes
+610154,Martin A Ryerson Elementary School,ES,Level 1,"41","37","45","96%",95.1,"97%",23.1,17.1,41.89321142,-87.71883334,Humboldt Park,"(41.89321142, -87.71883334)",high misconduct,higher than expected misconduct
+610065,Emmett Louis Till Math And Science Academy,ES,Level 3,"49","42","47","88%",95.7,"93%",3.2,3.5,41.77544062,-87.60932095,Woodlawn,"(41.77544062, -87.60932095)",high misconduct,aligned expectations
+609873,Crown Community Academy Of Fine Arts Center Elementary School,ES,Level 2,"45","31","49","93%",100.5,"97%",3.9,8.8,41.85266155,-87.7125068,North Lawndale,"(41.85266155, -87.7125068)",high misconduct,no extremes
+609916,Enrico Fermi Elementary School,ES,Level 3,"42","47",NDA,"90%",101.2,"95%",0.6,2.6,41.76772772,-87.59039017,South Shore,"(41.76772772, -87.59039017)",high misconduct,aligned expectations
+610253,Julia C Lathrop Elementary School,ES,Level 3,NDA,NDA,"40","91%",113.5,"96%",5.9,4.0,41.86119482,-87.7093241,North Lawndale,"(41.86119482, -87.7093241)",high misconduct,aligned expectations
+610280,Kate S Buckingham Special Education Center,ES,Level 3,NDA,NDA,NDA,"83%",116.9,"94%",0.0,0.0,41.72782129,-87.56439326,Calumet Heights,"(41.72782129, -87.56439326)",high misconduct,aligned expectations
+609891,James R Doolittle Jr Elementary School,ES,Level 3,NDA,NDA,"44","91%",134.8,"95%",2.2,1.1,41.8310921,-87.61291629,Douglas,"(41.8310921, -87.61291629)",high misconduct,aligned expectations
+609997,Oliver Wendell Holmes Elementary School,ES,Level 3,NDA,NDA,"48","87%",139.8,"92%",5.0,3.0,41.79376044,-87.64977785,Englewood,"(41.79376044, -87.64977785)",high misconduct,aligned expectations
+609835,Daniel R Cameron Elementary School,ES,Level 3,NDA,NDA,"46","93%",153.9,"96%",10.3,5.9,41.90378521,-87.71796315,Humboldt Park,"(41.90378521, -87.71796315)",high misconduct,aligned expectations
+610258,Florence B Price Elementary School,ES,Level 3,NDA,NDA,"46","90%",156.6,"95%",0.0,0.7,41.81534262,-87.6038735,Kenwood,"(41.81534262, -87.6038735)",high misconduct,aligned expectations
+610210,Alexander Von Humboldt Elementary School,ES,Level 3,NDA,NDA,"43","93%",185.5,"96%",8.6,5.7,41.90672216,-87.69300325,West Town,"(41.90672216, -87.69300325)",high misconduct,aligned expectations
+610172,William T Sherman Elementary School,ES,Level 3,NDA,NDA,"49","92%",230.6,"95%",8.1,1.7,41.79978772,-87.65025483,New City,"(41.79978772, -87.65025483)",high misconduct,aligned expectations
+610075,Moses Montefiore Special Elementary School,ES,Level 3,NDA,NDA,"46","80%",251.6,"94%",0.0,0.0,41.86471954,-87.66648084,Near West Side,"(41.86471954, -87.66648084)",high misconduct,aligned expectations
